@@ -1,0 +1,51 @@
+{
+  "game": "Ecco the Dolphin",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Perc",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/ecco-open-ocean.png",
+        "caption": "Open Ocean"
+      },
+      {
+        "title": "Open Ocean",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called Open Ocean. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Sharks",
+        "text": "The Open Ocean level has no puzzles, only a long, cold crossing full of sharks, says a GameFAQs walkthrough."
+      },
+      {
+        "title": "Whale song",
+        "text": "Mean Machines Sega heard \"a fantastic mix of atmospheric wispy or thumping tunes, and real Whale and Dolphin song.\""
+      }
+    ]
+  }
+}

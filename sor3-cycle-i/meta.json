@@ -1,0 +1,66 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-cycle-i.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Cycle I",
+        "text": "Cycle I is the music of the second part of Stage 1 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "A boat in Japan",
+        "text": "In the Japanese version of Streets of Rage 3, a fighter named Ash arrives by boat in Stage 1 and sends in his goons, says Sega Retro. In the West Ash was cut, and the boat brings Shiva instead."
+      }
+    ]
+  }
+}

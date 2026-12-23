@@ -1,0 +1,63 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Pad 4",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Because You're the Number One (Name Entry Ace Ranking)",
+        "text": "Because You're the Number One is the name entry music of Thunder Force IV (Technosoft, 1992) for a top score. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Saxophone",
+        "text": "A review of the 2014 CD heard a relaxed tune with synth saxophone and jazz piano."
+      }
+    ]
+  }
+}

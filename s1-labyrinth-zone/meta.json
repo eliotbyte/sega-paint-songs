@@ -1,0 +1,76 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Whistle",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/s1-labyrinth-zone.png",
+        "caption": "Labyrinth"
+      },
+      {
+        "title": "Labyrinth Zone",
+        "text": "Labyrinth Zone is the water level of Sonic the Hedgehog (Sega, 1991). Its background art was made by Rieko Kodama, who is credited in the game as \"Phenix Rie\"."
+      },
+      {
+        "title": "The sound of a bubble",
+        "text": "In Labyrinth Zone, Sonic can breathe in the air bubbles that rise from the floor. Sega Retro credits the little sound of that breath to Yukifumi Makino, one of the two sound programmers of Sonic the Hedgehog, who is credited in the game as \"Macky\"."
+      }
+    ]
+  }
+}

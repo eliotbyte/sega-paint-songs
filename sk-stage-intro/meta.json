@@ -1,0 +1,56 @@
+{
+  "game": "Skeleton Krew",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/intro.png",
+        "caption": "Intro"
+      },
+      {
+        "title": "Stage Intro",
+        "text": "Stage Intro is a four-second jingle of the Mega Drive game Skeleton Krew (Core Design, 1995), named for the start of a stage. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Six levels",
+        "text": "The levels are Monstrocity, Elevator Shaft, Sewer Duct, Mars, Venus and Kadaver's Base, says Sega Retro."
+      },
+      {
+        "title": "Spooky",
+        "text": "\"Mostly spooky ambient psychedelia, with a bit of rave for good measure,\" wrote the ripper, DJ Squarewave."
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Game Over",
+        "text": "This six-second jingle is known as the Game Over music of Gunstar Heroes (Treasure, 1993). Norio Hanzawa composed the music of the game."
+      },
+      {
+        "title": "Ten seconds",
+        "text": "In 1994 Gunstar Heroes came to the arcades on Sega's Mega-Play board, says Wikipedia, where a player had ten seconds to decide whether to continue."
+      },
+      {
+        "title": "Two colors of vinyl",
+        "text": "The 2017 Data Discs vinyl of Gunstar Heroes came on two records, blue and red, for the game's two heroes."
+      }
+    ]
+  }
+}

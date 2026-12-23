@@ -1,0 +1,71 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Vibes",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/s1-spring-yard-zone.png",
+        "caption": "Spring Yard"
+      },
+      {
+        "title": "Spring Yard Zone",
+        "text": "Spring Yard Zone is the third level of Sonic the Hedgehog (Sega, 1991). Sega Retro credits its level design to Naoto Ohshima, the artist who created Sonic himself."
+      },
+      {
+        "title": "From cassette to chip",
+        "text": "Masato Nakamura, the composer of Sonic the Hedgehog, didn't program the Genesis himself. He told Sega that at the time he had to \"record onto cassette\". Then Hiroshi Kubota, one of the game's two sound programmers, turned his demo tapes into music data for the Genesis and fine-tuned the instrument sounds, according to Sega Retro. Kubota is credited in the game under the name \"Jimita\"."
+      }
+    ]
+  }
+}

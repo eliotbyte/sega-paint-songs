@@ -1,0 +1,87 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-2-page-1-3-last-to-follow.png",
+        "caption": "Mongoria"
+      },
+      {
+        "title": "Page 1-3 (Last to Follow)",
+        "text": "Episode 2, Page 1-3 is the third song on the first page of the Himalayan episode of Comix Zone. Roadkill turned it into \"Last to Follow,\" the song that closes their CD. In the tournament, Mongoria throws her bladed hair at Sketch Turner, but she has a weakness. When Roadkill the rat shows up, she screams, \"Eeeks, a mouse!\""
+      },
+      {
+        "title": "The CD that was swapped",
+        "text": "Comix Zone was meant to come with a CD of its own music, played by Howard Drossin's grunge band with real vocals. \"Marketing decided to do their own thing at the last minute,\" designer Peter Morawiec told Sega-16 in 2007. \"We were all pretty bummed about it, Howard in particular.\""
+      }
+    ]
+  }
+}

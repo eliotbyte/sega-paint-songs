@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/gh-dice-dance-days.png",
+        "caption": "Dice Palace"
+      },
+      {
+        "title": "Dice-Dance-Days",
+        "text": "Dice-Dance-Days is the music of Stage 4 of Gunstar Heroes (Treasure, 1993), Black's Dice Palace, by the order of the game's music table. The stage is a board game: throw the die and see what the square brings. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Squares",
+        "text": "On a \"FIGHT!\" square of the Dice Palace waits a mini-boss or a timed challenge, says Sega Retro. \"TAKE AN ITEM\" opens an item room, and \"THE WAY BACK\" sends the player back to the start."
+      },
+      {
+        "title": "Left out",
+        "text": "The Game Gear version of Gunstar Heroes, made by M2 in 1995, has no Black's Dice Palace at all."
+      }
+    ]
+  }
+}

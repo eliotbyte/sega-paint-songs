@@ -1,0 +1,92 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Rumble",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    },
+    {
+      "name": "Tom hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Tom mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Tom low",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-aquatic-ruin-zone.png",
+        "caption": "Aquatic Ruin"
+      },
+      {
+        "title": "Aquatic Ruin Zone",
+        "text": "Aquatic Ruin Zone is the third level of Sonic the Hedgehog 2 (Sega, 1992). VGMPF lists its tune at 1 minute 23 seconds."
+      },
+      {
+        "title": "Catchy or dull?",
+        "text": "The reviewers of the Sonic Stadium Soundtrack Squad Review (2010) were not sure about this one. Extaticus called it one of the \"catchy classics\" that stay in your head for years. But JezMM put Aquatic Ruin Zone with the slower tunes that \"felt either repetitive or just a bit dull\"."
+      }
+    ]
+  }
+}

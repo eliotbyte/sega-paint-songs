@@ -1,0 +1,70 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Tom",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Perc 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Perc 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-the-dark-city.png",
+        "caption": "Round 5"
+      },
+      {
+        "title": "The Dark City",
+        "text": "The Dark City is the music of Round 5 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The fifth district on its list is Area Code 818, skyscrapers and freeways, with a fight on top of a truck carrying a huge missile. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Jazz at night",
+        "text": "Chris Greening of Video Game Music Online heard jazz in The Dark City, fitting a city at night. He also noted that it loops sooner than most of the game's tracks."
+      },
+      {
+        "title": "Signed",
+        "text": "Designer Takashi Yuda signed his backgrounds in the game, says Sega Retro: \"YU DA\" in Round 5-2 and \"YUDA\" on the Round 5 boss."
+      }
+    ]
+  }
+}

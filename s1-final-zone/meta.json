@@ -1,0 +1,61 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Horn",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Timpani hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Timpani low",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/s1-final-zone.png",
+        "caption": "Final Zone"
+      },
+      {
+        "title": "Final Zone",
+        "text": "Final Zone is the last level of Sonic the Hedgehog (Sega, 1991), a short single stage. Wikipedia describes it as one last fight with Dr. Eggman inside a large machine. Its tune is among the shortest zone tunes in the game, at 50 seconds in VGMPF's track list."
+      }
+    ]
+  }
+}

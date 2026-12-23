@@ -1,0 +1,53 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 3",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Wabi",
+        "text": "Wabi plays in Shinobi III: Return of the Ninja Master (Sega, 1993) when Joe loses his last life, a moment the game's table of music calls \"Last One Miss\"."
+      },
+      {
+        "title": "Only a push",
+        "text": "In Shinobi III, Joe loses a life when his life gauge runs out. Touching an enemy only knocks him back, says Sega Retro; it is the weapons that hurt."
+      }
+    ]
+  }
+}

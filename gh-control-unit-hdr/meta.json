@@ -1,0 +1,80 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Control Unit HDR",
+        "text": "Control Unit HDR is a short tune of Gunstar Heroes (Treasure, 1993). The game's Core Guard System, fought at the end of Stage 6, is made of three units, the Hammer, the Dragon and the Runner, which fits the title, but no source says where the tune plays. Norio Hanzawa composed it."
+      },
+      {
+        "title": "64 colors",
+        "text": "The Mega Drive shows only 64 colors at once, says Wikipedia, so the team behind Gunstar Heroes worked with two palettes of 32."
+      }
+    ]
+  }
+}

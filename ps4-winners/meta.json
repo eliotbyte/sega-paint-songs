@@ -1,0 +1,69 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare 1 B4",
+      "sprite": "snare"
+    },
+    {
+      "name": "Kick 1 C#5",
+      "sprite": "drum"
+    },
+    {
+      "name": "Perc 1 D5",
+      "sprite": "bolt"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/ps4-winners.png",
+        "caption": "Victory"
+      },
+      {
+        "title": "Winners!",
+        "text": "Winners! is the victory jingle of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Joined",
+        "text": "On the 2023 vinyl of Phantasy Star IV, Winners! and the battle theme Meet Them Head-On! are one track, as they follow each other in the game."
+      },
+      {
+        "title": "Rika pink",
+        "text": "The 2023 double vinyl of Phantasy Star IV came on two \"Rika pink\" records, with notes by Jeremy Parish, says Sega Retro."
+      }
+    ]
+  }
+}

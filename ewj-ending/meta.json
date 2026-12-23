@@ -1,0 +1,52 @@
+{
+  "game": "Earthworm Jim",
+  "layers": {
+    "L0": {
+      "name": "Brass 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L1": {
+      "name": "Horn",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Brass 2",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L3": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Brass 3",
+      "role": "lead",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ewj/ewj-ending.png",
+        "caption": "Ending"
+      },
+      {
+        "title": "Ending",
+        "text": "The ending of Earthworm Jim (Shiny Entertainment, 1994) plays after Jim has defeated the Queen and met her twin sister, Princess Whats-Her-Name. Sega Retro calls the ending bitter-sweet, with one final surprise. VGMPF lists the music at one minute."
+      },
+      {
+        "title": "CD quality",
+        "text": "The Sega CD and Windows versions of Earthworm Jim, called Special Edition, have the music remastered to CD quality. VGMPF says it was well received because it kept the essence of the original soundtrack."
+      }
+    ]
+  }
+}

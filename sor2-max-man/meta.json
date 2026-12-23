@@ -1,0 +1,72 @@
+{
+  "game": "Streets of Rage 2",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Max Man",
+        "text": "Max Man is the music of the fight with Shiva in Streets of Rage 2 (Sega, 1992), according to Sega Retro. In the game's story Shiva is Mr. X's bodyguard, and the heroes face the two of them at the end."
+      },
+      {
+        "title": "Max the wrestler",
+        "text": "Max Thunder, the slow but powerful wrestler of Streets of Rage 2, was designed from scratch by Ayano Koshiro. Her brother Yuzo, she said, \"loves throw-based characters\", the ones that are hard to use but finish a fight with one hit."
+      }
+    ]
+  }
+}

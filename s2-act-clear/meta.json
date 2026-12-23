@@ -1,0 +1,79 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Timpani hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Timpani deep",
+      "sprite": "mushroom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-act-clear.png",
+        "caption": "Act clear"
+      },
+      {
+        "title": "Act Clear",
+        "text": "The Act Clear jingle of Sonic the Hedgehog 2 (Sega, 1992) is a six-second fanfare that plays when Sonic finishes an act. Sega Retro credits it to Masato Nakamura."
+      },
+      {
+        "title": "Eleven zones, twenty acts",
+        "text": "According to Wikipedia, Sonic the Hedgehog 2 has eleven zones with twenty acts in all. Most zones have two acts, and the last act of each zone ends with a boss battle against Dr. Robotnik."
+      }
+    ]
+  }
+}

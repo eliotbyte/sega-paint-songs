@@ -1,0 +1,48 @@
+{
+  "game": "M.U.S.H.A.",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Round Clear",
+        "text": "Round Clear is a nine-second jingle in the sound test of M.U.S.H.A. (Compile, 1990), named for clearing a round. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Seven rounds",
+        "text": "M.U.S.H.A. has seven rounds, says Sega Retro, three special weapons and six formations for the helper options."
+      }
+    ]
+  }
+}

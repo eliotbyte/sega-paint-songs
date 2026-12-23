@@ -1,0 +1,66 @@
+{
+  "game": "Ecco: The Tides of Time",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Pluck 5",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/e2-fish-city.png",
+        "caption": "Fish City"
+      },
+      {
+        "title": "Fish City",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Fish City, a level of the epilogue after Atlantis, says Sega Retro. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "The ending",
+        "text": "At the end, says Wikipedia, the Vortex Queen reaches the time machine first and is sent to prehistoric times. Ecco keeps the machine and vanishes into an unknown era."
+      },
+      {
+        "title": "As good",
+        "text": "Clarke Gibson of Sega-16, reviewing the Sega CD version, still said that \"the 16-bit cart music is also superb, and as good in its own right.\""
+      }
+    ]
+  }
+}

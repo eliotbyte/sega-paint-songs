@@ -1,0 +1,43 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Death",
+        "text": "This is the jingle of Castlevania: Bloodlines (Konami, 1994) for losing a life, by the rip's label. Michiru Yamane made the sound of the game."
+      },
+      {
+        "title": "The sound chip",
+        "text": "William Villanueva of Sega-16 wrote that \"the music takes a blow due to the Genesis' sound chip\", but still counted it among the best of the series."
+      }
+    ]
+  }
+}

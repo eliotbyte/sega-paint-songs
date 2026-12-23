@@ -1,0 +1,73 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/sh3-izayoi.png",
+        "caption": "Round 6-2"
+      },
+      {
+        "title": "Izayoi",
+        "text": "Izayoi is the music of Round 6-2 of Shinobi III: Return of the Ninja Master (Sega, 1993), a house of traps with spikes that shoot up from the floor, ninjas who dive at Joe and walls of spikes that close in. Sega Retro credits it to Hirofumi Murasaki."
+      },
+      {
+        "title": "Behind the first door",
+        "text": "RQ87 tells where to find a hidden ninjutsu item in the trap house of Shinobi III. It is behind the first door, and Joe has to duck and throw a shuriken to get it."
+      }
+    ]
+  }
+}

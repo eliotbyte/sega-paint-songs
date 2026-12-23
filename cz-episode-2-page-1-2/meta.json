@@ -1,0 +1,84 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L4": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-2-page-1-2.png",
+        "caption": "Tibet"
+      },
+      {
+        "title": "Episode 2, Page 1-2",
+        "text": "Episode 2, Page 1-2 is the second song of the Himalayan page in Comix Zone. In Tibet City, a local asks Sketch Turner if he has come from the temple to fight in the tournament. \"Err, yeah, sure!\" he says. In the tournament chamber he faces Gravis, Styx the monk and Mongoria, who tell him the tournament is only for graduates of the temple master, Kung-Fung."
+      },
+      {
+        "title": "Voices from down the hall",
+        "text": "Howard Drossin did all the sound in Comix Zone, voices included. \"The voices include myself and various other people that I pulled into my office and sat in front of a microphone,\" he told Gamasutra in 2009. For the female fighter's cries he asked two administrative assistants from down the hall, who \"were thrilled to be in the game.\""
+      }
+    ]
+  }
+}

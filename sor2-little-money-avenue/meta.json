@@ -1,0 +1,72 @@
+{
+  "game": "Streets of Rage 2",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Little Money Avenue",
+        "text": "Little Money Avenue is in Streets of Rage 2 (Sega, 1992), but the game never plays it. Sega Retro marks it as unused in the table of music, so it can only be heard in the sound test."
+      },
+      {
+        "title": "Saved by the album",
+        "text": "The 1993 soundtrack album of Streets of Rage 2 has Little Money Avenue as its last track. Before it comes Walking Bottom, another tune that never made it into the game and exists only in prototype versions, says Sega Retro."
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Opening",
+        "text": "Opening is the title screen music of The Revenge of Shinobi (Sega, 1989), known in Japan as The Super Shinobi. Yuzo Koshiro composed it, and the title screen itself credits him: \"MUSIC (c)1989 YUZO KOSHIRO\"."
+      },
+      {
+        "title": "Ask for it",
+        "text": "Developers at Sega were mostly kept from crediting themselves, says Sega Retro, but Yuzo Koshiro's name went on the title screen. Kotaku says it was his mother who told him to ask Sega for the credit."
+      },
+      {
+        "title": "Sonny Chiba",
+        "text": "The intro and title screen of The Revenge of Shinobi show the actor Sonny Chiba as Hattori Hanzo. The 2009 Wii release replaced him with a photo of M2's director, Tsuyoshi Matsuoka, says Sega Retro."
+      }
+    ]
+  }
+}

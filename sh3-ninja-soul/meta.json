@@ -1,0 +1,78 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/sh3-ninja-soul.png",
+        "caption": "Round 2"
+      },
+      {
+        "title": "Ninja Soul",
+        "text": "Ninja Soul plays in Round 2 of Shinobi III: Return of the Ninja Master (Sega, 1993), called Secret Entry, where Joe gets into the enemy base. Sega Retro puts it in Round 2-2, while the fan shrine RQ87 puts it in 2-1."
+      },
+      {
+        "title": "Kites and elevators",
+        "text": "Inside the base of Round 2 of Shinobi III, ninjas drop from kites, soldiers carry shields and boomerangs, and a rising elevator can crush Joe, says RQ87. A golden ninja who throws three spears guards the way."
+      }
+    ]
+  }
+}

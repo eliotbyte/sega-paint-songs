@@ -1,0 +1,56 @@
+{
+  "game": "The Adventures of Batman & Robin",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/bm-gotham-by-night.png",
+        "caption": "Gotham by night"
+      },
+      {
+        "title": "Gotham by Night",
+        "text": "Gotham by Night is the music of the first level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), \"Happy Birthday to Me!\", says a fan's track list, matched to the rip by order and length. The Joker celebrates his birthday by stealing diamonds. Jesper Kyd composed it."
+      },
+      {
+        "title": "The plan",
+        "text": "Mr. Freeze wants to freeze Gotham, says Sega Retro. To keep Batman and Robin busy, he frees the Joker, Two-Face and the Mad Hatter."
+      },
+      {
+        "title": "Flashlights",
+        "text": "In a night stage, enemies carry flashlights that light up the scene, says Hardcore Gamer, even after they are knocked out."
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Cymbal 1 E5",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/ps4-field-motavia.png",
+        "caption": "Motavia"
+      },
+      {
+        "title": "Field Motavia",
+        "text": "Field Motavia is the music of the overworld of Motavia in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo. Motavia is turning back into desert as climate machines from a thousand years ago fail."
+      },
+      {
+        "title": "A western",
+        "text": "Retro XP hears a bit of a western in the field theme of Phantasy Star IV, a contrast with the science fiction of the rest of the music."
+      },
+      {
+        "title": "The only one",
+        "text": "Izuho Numata is the only known member of the Phantasy Star IV staff who had also worked on Phantasy Star III, says Sega Retro."
+      }
+    ]
+  }
+}

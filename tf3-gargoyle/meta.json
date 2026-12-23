@@ -1,0 +1,66 @@
+{
+  "game": "Thunder Force III",
+  "layers": {
+    "L0": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Piano 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Piano 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/tf3-gargoyle.png",
+        "caption": "Gargoyle"
+      },
+      {
+        "title": "Gargoyle (Stage 1 Boss)",
+        "text": "Gargoyle is the boss music of Hydra in Thunder Force III (Technosoft, 1990), for the fight with the Gargoyle. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "A living boss",
+        "text": "Unlike most Thunder Force bosses, Gargoyle is a creature more than a machine, says the Thunder Force Wiki: a reptile cyborg that walks, jumps and breathes fire. Its weak spot is its stomach."
+      },
+      {
+        "title": "Again and again",
+        "text": "The Gargoyle came back as Gargoyle Diver in Thunder Force IV and Gargoyle Perfect in Thunder Force VI, says the Thunder Force Wiki."
+      }
+    ]
+  }
+}

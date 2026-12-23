@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/choose.png",
+        "caption": "Choose"
+      },
+      {
+        "title": "Choose a Path",
+        "text": "Choose a Path plays while the player picks a stage in Gunstar Heroes (Treasure, 1993). The first four stages, the Ancient Ruins, the Underground Mine, the Flying Battleship and Black's Dice Palace, can be played in any order. Norio Hanzawa composed it."
+      },
+      {
+        "title": "More health each time",
+        "text": "Each stage cleared in Gunstar Heroes adds 20 to the starting vitality, says Sega Retro, up to 220. So the order of the stages is a real choice."
+      },
+      {
+        "title": "Six people",
+        "text": "Gunstar Heroes was made by a core team of six, says Wikipedia: two programmers, two graphic artists and two sound people, Norio Hanzawa for music and Satoshi Murata for sound design."
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Perc 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-cycle-ii.png",
+        "caption": "The lab"
+      },
+      {
+        "title": "Cycle II",
+        "text": "Cycle II plays in the second part of Stage 7 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "No human touch",
+        "text": "Motohiro Kawashima said of Streets of Rage 3: \"With Bare Knuckle III we got rid of even more of the human element.\" The two composers, he said, \"were trying to push the limits of game music\"."
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Piano 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Piano 4",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/tf4-the-sky-line.png",
+        "caption": "Air Raid"
+      },
+      {
+        "title": "The Sky Line (Stage 3A)",
+        "text": "The Sky Line is the music of the first half of Stage 3 of Thunder Force IV (Technosoft, 1992), Air Raid, where the player flies through a huge enemy fleet. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "White knuckles",
+        "text": "\"Mighty war hulks festoon the skies,\" said MegaTech, and called the stage \"a white knuckle ride\"."
+      },
+      {
+        "title": "Steering",
+        "text": "It is the first level where big objects that cannot be destroyed must be steered around, says StrategyWiki."
+      }
+    ]
+  }
+}

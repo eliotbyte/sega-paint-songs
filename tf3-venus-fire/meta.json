@@ -1,0 +1,70 @@
+{
+  "game": "Thunder Force III",
+  "layers": {
+    "L0": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/tf3-venus-fire.png",
+        "caption": "Gorgon"
+      },
+      {
+        "title": "Venus Fire (Stage 2 - Gorgon)",
+        "text": "Venus Fire is the music of Gorgon, a lava planet of Thunder Force III (Technosoft, 1990) where columns of lava shoot up, listed as Stage 2 on the 2020 album. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Melody",
+        "text": "Leon Staton of Video Game Music Online singled out Venus Fire to show Toshiharu Yamanishi's sense of melody. Yamanishi had just joined Technosoft's sound team."
+      },
+      {
+        "title": "Twin Vulcan",
+        "text": "The boss of Gorgon is Twin Vulcan, two machines that circle the screen, says Sega Retro."
+      },
+      {
+        "title": "A bonus",
+        "text": "The 2020 album has a bonus track, \"Venus Fire -1991 MD Omake Other Ver.\"."
+      }
+    ]
+  }
+}

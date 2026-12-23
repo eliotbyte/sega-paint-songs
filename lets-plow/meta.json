@@ -1,0 +1,73 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM Drums",
+      "role": "perc",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [
+    {
+      "name": "Guitar chug",
+      "sprite": "skull"
+    },
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/skitchin/denver.png",
+        "caption": "Race 2 · Denver"
+      },
+      {
+        "title": "Let's Plow",
+        "text": "Denver is the shortest race in Skitchin', just 4.5 miles, and Let's Plow is its song. The game warns you that Denver drivers don't keep to one side of the road, so watch your rear-view mirror. The password for the race is BRONCOS."
+      },
+      {
+        "title": "Almost Road Rash III",
+        "text": "Early in 1994, a reader asked the British magazine Mean Machines Sega when \"Road Rash III: Roller Rash\" would come out. The magazine replied that the game was called Skitchin and was due in March. The reader wasn't far off, since Skitchin' runs on the Road Rash II engine."
+      },
+      {
+        "title": "The host rates each course",
+        "text": "Before each race, the game's TV host tells you how tough the course will be. His ratings run from \"a cake walk\" and \"easy, even for Handbags\" up to \"a donor skate\" and \"the pinnacle of pain.\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Hi-hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-terrible-beat.png",
+        "caption": "A boss"
+      },
+      {
+        "title": "Terrible Beat",
+        "text": "Terrible Beat is the boss music of The Revenge of Shinobi (Sega, 1989). Every Round ends with a boss of its own, after two other scenes. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Famous faces",
+        "text": "The first version of The Revenge of Shinobi had bosses that looked like Godzilla, Spider-Man, the Terminator and Batman, says Sega Retro. Later versions changed them one by one, and Batman became Devilman."
+      },
+      {
+        "title": "Sketches",
+        "text": "The director, Noriyoshi Oba, admitted that his rough sketches were meant to be redesigned, but never were, says Wikipedia. So the bosses kept their famous looks."
+      }
+    ]
+  }
+}

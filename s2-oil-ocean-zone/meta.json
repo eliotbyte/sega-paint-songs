@@ -1,0 +1,76 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-oil-ocean-zone.png",
+        "caption": "Oil Ocean"
+      },
+      {
+        "title": "Oil Ocean Zone",
+        "text": "Oil Ocean Zone is the seventh level of Sonic the Hedgehog 2 (Sega, 1992). Its graphics were made by the artist Craig Stitt, according to Sega Retro. Wikipedia says that the zone's artwork was redone before the game was finished."
+      },
+      {
+        "title": "A slower tune",
+        "text": "In the Sonic Stadium Soundtrack Squad Review (2010), the reviewer JezMM counted Oil Ocean Zone among the slower tunes in Sonic the Hedgehog 2 that he found \"either repetitive or just a bit dull\"."
+      }
+    ]
+  }
+}

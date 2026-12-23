@@ -1,0 +1,91 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L4": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-3-page-1-1.png",
+        "caption": "Episode 3"
+      },
+      {
+        "title": "Episode 3, Page 1-1",
+        "text": "Episode 3, Page 1-1 opens \"Curse of the Dead Ships,\" the last episode of Comix Zone, on the dried-up sea floor of the Zealand atolls. \"Wow, this meteor sure did some damage!\" Sketch Turner says. General Alissa Cyan has satellite photos that show suspicious structures nearby."
+      },
+      {
+        "title": "GameFan was impressed",
+        "text": "GameFan reviewed Comix Zone in August 1995. One of its reviewers wrote that the game has \"some of the best sound effects and music I have ever heard the system execute.\" Another added, \"The music shocked me too, nice job!\""
+      },
+      {
+        "title": "Comix Zone on MIDI",
+        "text": "Sega brought Comix Zone to Windows in November 1995. The PC version plays the soundtrack through the computer's MIDI instruments instead of the Genesis FM chip, which Hardcore Gaming 101 calls \"not great.\""
+      }
+    ]
+  }
+}

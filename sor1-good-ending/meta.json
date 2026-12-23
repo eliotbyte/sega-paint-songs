@@ -1,0 +1,80 @@
+{
+  "game": "Streets of Rage",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/sor1-good-ending.png",
+        "caption": "Good ending"
+      },
+      {
+        "title": "Good Ending",
+        "text": "The good ending music of Streets of Rage (Sega, 1991) is called My Little Baby on the 1991 soundtrack album, where it runs 1 minute 58 seconds."
+      },
+      {
+        "title": "Funkadelic",
+        "text": "Electronic Gaming Monthly called the music of Streets of Rage \"funkadelic\" and said it rivaled Sonic the Hedgehog, says Wikipedia. Mega magazine later placed the game sixth among its top Mega Drive games of all time."
+      },
+      {
+        "title": "Who helped with the sound",
+        "text": "The in-game credits of Streets of Rage say \"Sound Assisted: T.N\". VGMPF identifies him as Takayuki Nakamura, who said he programmed the sound."
+      }
+    ]
+  }
+}

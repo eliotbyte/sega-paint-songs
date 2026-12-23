@@ -1,0 +1,56 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/cv-a-vision-of-dark-secrets.png",
+        "caption": "Elizabeth Bartley"
+      },
+      {
+        "title": "A Vision of Dark Secrets (Opening Theme)",
+        "text": "A Vision of Dark Secrets plays in the opening scene of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
+      },
+      {
+        "title": "1917",
+        "text": "\"In 1917, a countess sought to revive the long dead spirit of the vampire. Her name was Elizabeth Bartley,\" reads the opening of the game."
+      },
+      {
+        "title": "Circle of the Moon",
+        "text": "An arrangement of this tune plays in Castlevania: Circle of the Moon when Dracula first appears, says the Castlevania Wiki."
+      }
+    ]
+  }
+}

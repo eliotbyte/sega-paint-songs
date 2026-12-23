@@ -1,0 +1,74 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-my-lover.png",
+        "caption": "Good ending"
+      },
+      {
+        "title": "My Lover",
+        "text": "My Lover is the music of the good ending of The Revenge of Shinobi (Sega, 1989), where Joe saves Naoko, Sega Retro's music table says. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Credits in Japan only",
+        "text": "The same cartridge plays in every region, says Sega Retro. A Japanese console shows the full good ending with the credits; American and European consoles cut the credits."
+      },
+      {
+        "title": "Orchestras",
+        "text": "A suite of the music, arranged by Yuzo Koshiro, was played by an orchestra in Leipzig in 2006, and later at PLAY! concerts in Stockholm and Singapore in 2007, says Sega Retro."
+      }
+    ]
+  }
+}

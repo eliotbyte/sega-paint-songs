@@ -1,0 +1,48 @@
+{
+  "game": "M.U.S.H.A.",
+  "layers": {
+    "L0": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Phase of the Phantom",
+        "text": "Phase of the Phantom is a short tune in the sound test of M.U.S.H.A. (Compile, 1990). No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Doppler",
+        "text": "The sound effects change pitch as things come closer or move away, says Wikipedia, to fake the Doppler effect."
+      }
+    ]
+  }
+}

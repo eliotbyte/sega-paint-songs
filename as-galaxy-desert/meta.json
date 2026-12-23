@@ -1,0 +1,116 @@
+{
+  "game": "Alien Soldier",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc 1",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Snare 4",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Cymbal 1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc pitched 4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc pitched 2",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc pitched 1",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/as-galaxy-desert.png",
+        "caption": "Stage 21"
+      },
+      {
+        "title": "Galaxy Desert",
+        "text": "Galaxy Desert is the music of level 4 of the Mega Drive game Alien Soldier (Treasure, 1995), stages 21 and 22, out in space, says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Bikers",
+        "text": "The space stage has an asteroid field with bikers, says Bogleech, and a floating boss that fires lasers."
+      },
+      {
+        "title": "Cats",
+        "text": "Cats on bikes and a missile come before the boss of stage 22, say speedrun notes."
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bell 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bell 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Super Sonic",
+        "text": "The Super Sonic tune of Sonic the Hedgehog 2 (Sega, 1992) plays when Sonic turns into Super Sonic. According to Wikipedia, he can only do that after collecting all seven Chaos Emeralds, and then by collecting 50 rings."
+      },
+      {
+        "title": "Rings on a clock",
+        "text": "As Super Sonic, Sonic is nearly invincible, runs faster and jumps farther. But he loses one ring every second, and when his rings run out he turns back, says Wikipedia. VGMPF lists the tune at 52 seconds."
+      }
+    ]
+  }
+}

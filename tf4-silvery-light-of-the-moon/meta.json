@@ -1,0 +1,67 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/tf4-silvery-light-of-the-moon.png",
+        "caption": "Ending"
+      },
+      {
+        "title": "Silvery Light of the Moon (Normal Ending)",
+        "text": "Silvery Light of the Moon is the ending music of Thunder Force IV (Technosoft, 1992) on Normal. Each difficulty level has its own ending tune. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Orn",
+        "text": "The game follows Thunder Force III, says Sega Retro: survivors of the ORN Empire attack from the planet Vios, and the new ship Rynex is sent."
+      }
+    ]
+  }
+}

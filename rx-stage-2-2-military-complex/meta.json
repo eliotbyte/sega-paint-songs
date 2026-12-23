@@ -1,0 +1,87 @@
+{
+  "game": "Ranger X",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 1",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 2",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 3",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 4",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 10",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/rx-stage-2-2-military-complex.png",
+        "caption": "Stage 2, later"
+      },
+      {
+        "title": "Stage 2-2 (Military Complex)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the second half of Stage 2, a hangar with runways in the background, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Eos",
+        "text": "Ranger X is helped by two support craft, says Sega Retro: the motorbike Indra, and Eos, a flying craft it can stand on."
+      }
+    ]
+  }
+}

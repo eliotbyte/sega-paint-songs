@@ -1,0 +1,43 @@
+{
+  "game": "Ecco the Dolphin",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Unused (Sound Test 18)",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is in the sound test, but the game never plays it, says the rip. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Another score",
+        "text": "The Sega CD version of Ecco has a new score by Spencer Nilsen, says Wikipedia, recorded for CD rather than played by the sound chip."
+      }
+    ]
+  }
+}

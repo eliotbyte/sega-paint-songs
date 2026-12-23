@@ -1,0 +1,80 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-the-poets-i.png",
+        "caption": "Stage 7"
+      },
+      {
+        "title": "The Poets I",
+        "text": "The Poets I plays on the other Stage 7 of Streets of Rage 3 (Sega, 1994), the one players reach when they fail to save the chief of police, according to a Japanese fan wiki. There they must arrest his impostor at city hall. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "Programmed by hand",
+        "text": "Motohiro Kawashima told Red Bull Music Academy that he did not use the automatic composition tool for every track of Streets of Rage 3: \"For example, Poet, I programmed that one the normal way.\""
+      },
+      {
+        "title": "Danceable",
+        "text": "Don Kotowski of Video Game Music Online found The Poets I one of the most approachable tracks of the game, saying it \"tastefully combines the experimental elements of this soundtrack with danceable beats and motivating melodies\"."
+      }
+    ]
+  }
+}

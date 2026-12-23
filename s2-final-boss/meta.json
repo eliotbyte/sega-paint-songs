@@ -1,0 +1,84 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bell 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Timpani mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Timpani low",
+      "sprite": "tom"
+    },
+    {
+      "name": "Timpani deep",
+      "sprite": "mushroom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-final-boss.png",
+        "caption": "Death Egg Robot"
+      },
+      {
+        "title": "Final Boss",
+        "text": "The final boss theme of Sonic the Hedgehog 2 (Sega, 1992) is the longest battle music in the game, 2 minutes 3 seconds in VGMPF's list. Sega Retro credits it to Masato Nakamura."
+      },
+      {
+        "title": "The last 48 hours",
+        "text": "According to Wikipedia, Sonic the Hedgehog 2 could be played from the first level to the end for the first time only in the last 48 hours of its development. The game came out on November 21, 1992 in Japan and three days later in the West."
+      }
+    ]
+  }
+}

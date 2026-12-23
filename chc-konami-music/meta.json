@@ -1,0 +1,52 @@
+{
+  "game": "Contra: Hard Corps",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/chc-konami-music.png",
+        "caption": "Music test"
+      },
+      {
+        "title": "Konami Music",
+        "text": "This three-second tune opens the music list of Contra: Hard Corps (Konami, 1994). No source says where it plays. Konami's own 2018 album of the game leaves it out."
+      },
+      {
+        "title": "Six names",
+        "text": "The credits of Contra: Hard Corps list six sound people under nicknames, says Sega Retro, among them \"Chiru2 Yamane\" and \"Gajokai\". VGMPF reads them as Hiroshi Kobayashi, Michiru Yamane, Akira Yamaoka and others."
+      }
+    ]
+  }
+}

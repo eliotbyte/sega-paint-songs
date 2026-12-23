@@ -1,0 +1,66 @@
+{
+  "game": "Streets of Rage",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Tom 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Game Over",
+        "text": "The Game Over music of Streets of Rage (Sega, 1991) lasts 11 seconds on the 1991 soundtrack album, the last track before the arranged versions."
+      },
+      {
+        "title": "Why club music",
+        "text": "Yuzo Koshiro wrote that house and techno were still a niche in Japan when he started on Streets of Rage in 1990. He chose them anyway because the Mega Drive sold so well in North America and Europe, where that music had caught on with the young."
+      }
+    ]
+  }
+}

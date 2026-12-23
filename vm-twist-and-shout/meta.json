@@ -1,0 +1,56 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Clank",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L2": {
+      "name": "Brass 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Brass 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-twist-and-shout.png",
+        "caption": "Day 16"
+      },
+      {
+        "title": "Day 16: Twist and Shout",
+        "text": "Twist and Shout is Day 16 of Vectorman (BlueSky Software, 1995), the last day. Vectorman fights the crazed Orbot Warhead here."
+      },
+      {
+        "title": "The plot",
+        "text": "The plot of Vectorman was inspired by the 1987 film The Running Man, says Sega Retro. \"You destroy a lot of TVs to get powerups,\" said Richard Karpp of BlueSky Software."
+      },
+      {
+        "title": "Techno",
+        "text": "\"The music is techno at its worst, but it's still pretty good,\" GamePro wrote of Vectorman in November 1995."
+      }
+    ]
+  }
+}

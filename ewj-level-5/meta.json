@@ -1,0 +1,98 @@
+{
+  "game": "Earthworm Jim",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L1": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L2": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bass 3",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Closed hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Rim",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Open hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ewj/ewj-level-5.png",
+        "caption": "Level 5"
+      },
+      {
+        "title": "Level 5",
+        "text": "Level 5 is the laboratory of Professor Monkey-For-A-Head in Earthworm Jim (Shiny Entertainment, 1994). Sega Retro calls it a \"rather imaginatively titled\" level. It ends with a boss fight against a chicken in a mech suit. VGMPF credits the music of this level to Keith Arem."
+      },
+      {
+        "title": "Samples going off",
+        "text": "Tommy Tallarico, who is credited with the music of Earthworm Jim by many sites, told Sega-16 in 2005 that if you listen to the first two Earthworm Jim games, \"you'll hear samples going off all the time\". This tune is a good example, because it uses ten different sampled sounds, more than any other tune in the game."
+      }
+    ]
+  }
+}

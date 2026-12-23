@@ -1,0 +1,78 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM Drums",
+      "role": "perc",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [
+    {
+      "name": "Guitar chug",
+      "sprite": "skull"
+    },
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "edited": true,
+    "pages": [
+      {
+        "picture": "../_games/skitchin/cover-7.png",
+        "caption": "Skitchin' · the box"
+      },
+      {
+        "title": "Blowout!",
+        "text": "When worn-out skates fall apart in the middle of a race in Skitchin', that's a blowout. It ends your race, and Blowout! plays."
+      },
+      {
+        "title": "Gear that wears out",
+        "text": "Six pieces of your gear wear out as you race: skates, wheels, knee pads, elbow pads, wrist guards and gloves. Each comes in five grades, from Economy, Beginner and Standard up to Quality and Professional."
+      },
+      {
+        "picture": "../_games/skitchin/lost.png",
+        "caption": ""
+      },
+      {
+        "title": "Face Plant, the snow version",
+        "text": "EA also planned a snow version of Skitchin' called Face Plant, a kind of Road Rash on skis and snowboards, with 15 rivals and a no-rules mode called Free Ride. The magazine Sega Zone put it on a cover in December 1993, but it was quietly canceled."
+      }
+    ]
+  }
+}

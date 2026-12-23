@@ -1,0 +1,62 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Chime 1",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L3": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Organ 4",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Chime 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-death-alley.png",
+        "caption": "Death Alley"
+      },
+      {
+        "title": "Information / Day 8: Death Alley",
+        "text": "This tune plays on the Information screen of Vectorman (BlueSky Software, 1995) and in the level Day 8, Death Alley. VGMPF lists it at 2 minutes 40 seconds."
+      },
+      {
+        "title": "A level that simply ends",
+        "text": "According to Sega Retro, most days of Vectorman end when Vectorman reaches the end of the level, which isn't marked, and does a victory pose. Death Alley, Day 8, is one of them. Bosses end only some of the days."
+      }
+    ]
+  }
+}

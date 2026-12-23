@@ -1,0 +1,52 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Bell 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Bell 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/terraport.png",
+        "caption": "Terraport"
+      },
+      {
+        "title": "Day 1: Terraport / Day 6: Bamboo Mill",
+        "text": "Terraport is Day 1 of Vectorman (BlueSky Software, 1995), and its boss is the Sludge Barge. Its tune plays again on Day 6, Bamboo Mill."
+      },
+      {
+        "title": "Flags from the roof",
+        "text": "The animated flags in the first level of Vectorman are real. According to Sega Retro, Mark Lorenzen, one of the game's designers, filmed the real flags on top of BlueSky's offices on a windy day, and the team digitized the video."
+      }
+    ]
+  }
+}

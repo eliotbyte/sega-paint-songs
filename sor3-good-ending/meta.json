@@ -1,0 +1,80 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-good-ending.png",
+        "caption": "Good ending"
+      },
+      {
+        "title": "Good Ending",
+        "text": "This is the music of the good ending of Streets of Rage 3 (Sega, 1994), by Yuzo Koshiro. Max, the wrestler from Streets of Rage 2, appears only here, says Wikipedia."
+      },
+      {
+        "title": "Jazz at the end",
+        "text": "Don Kotowski of Video Game Music Online, who did not like much of the soundtrack, praised \"the uplifting jazzy ending theme\" of Streets of Rage 3."
+      },
+      {
+        "title": "Ahead of its time",
+        "text": "When Streets of Rage 3 came out, Mean Machines called its music \"terrible\". In 2018 John Twells of Fact called it Yuzo Koshiro and Motohiro Kawashima's \"crowning achievement\", says Wikipedia."
+      }
+    ]
+  }
+}

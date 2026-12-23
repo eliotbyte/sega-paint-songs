@@ -1,0 +1,92 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/sh3-mandara.png",
+        "caption": "Round 1 boss"
+      },
+      {
+        "title": "Mandara",
+        "text": "Mandara is the boss music of Rounds 1 and 6 of Shinobi III: Return of the Ninja Master (Sega, 1993), says the fan shrine RQ87. Sega Retro's table lists it as \"Boss 1\"."
+      },
+      {
+        "title": "The samurai with two swords",
+        "text": "The first boss of Shinobi III is a monster samurai with two swords and a spear who blocks shuriken, so the dash slice is the way to hurt him. He changes color as he takes damage, says RQ87."
+      },
+      {
+        "title": "Six doors",
+        "text": "The boss of Round 6 of Shinobi III is the Ninja Master, who comes in two, one of them only a shadow, and teleports between six doors, according to RQ87."
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Hi-hat 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-dance-club.png",
+        "caption": "The disco"
+      },
+      {
+        "title": "Dance Club",
+        "text": "Dance Club is a short tune by Yuzo Koshiro in Streets of Rage 3 (Sega, 1994). The 2017 vinyl album calls it Disco, and a Japanese fan wiki puts that track at the end of Stage 2, where the night walk downtown leads to the Atlas Disco."
+      },
+      {
+        "title": "Left off the CD",
+        "text": "Dance Club is one of the tunes of Streets of Rage 3 that the 1994 soundtrack CD left out. It first came out on the 2017 vinyl, under the name Disco."
+      }
+    ]
+  }
+}

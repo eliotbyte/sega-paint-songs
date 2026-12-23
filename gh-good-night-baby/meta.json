@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/gh-good-night-baby.png",
+        "caption": "Stage 6, space"
+      },
+      {
+        "title": "Good Night, Baby!",
+        "text": "Good Night, Baby! is the music of Stage 6 of Gunstar Heroes (Treasure, 1993), by the order of the game's music table: a shoot-'em-up in space, where Seven Force is fought a second time. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Two pilots",
+        "text": "In Stage 6 of Gunstar Heroes one player can fly the ship while the other works a weapon satellite, says Sega Retro. Jumping together gives a stronger boost, with a moment of invincibility."
+      },
+      {
+        "title": "NAMI",
+        "text": "Stage 6 hides a challenge, says Sega Retro: dodge homing bullets for 100 in-game minutes, and the message \"NAMI\" appears with a bonus of 930,410 points. Nami is the game's designer, Hideyuki Suganami."
+      }
+    ]
+  }
+}

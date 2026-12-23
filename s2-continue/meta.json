@@ -1,0 +1,52 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Continue",
+        "text": "The Continue tune of Sonic the Hedgehog 2 (Sega, 1992) lasts about nine seconds. Sega Retro lists it as number 1C in the game's table of music and credits it to Masato Nakamura."
+      },
+      {
+        "title": "From the first game",
+        "text": "The notes of this tune fall on exactly the same steps as in the Continue tune of the first Sonic the Hedgehog."
+      }
+    ]
+  }
+}

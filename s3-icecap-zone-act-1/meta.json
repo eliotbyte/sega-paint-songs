@@ -1,0 +1,100 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc 9",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    },
+    {
+      "name": "Perc 10",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Snare 5",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc 11",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Snare 7",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-icecap-zone-act-1.png",
+        "caption": "Icecap 1"
+      },
+      {
+        "title": "Icecap Zone Act 1",
+        "text": "This is the music of Act 1 of IceCap, the fifth zone of Sonic 3 & Knuckles (Sega, 1994). Sonic Retro credits Bruce Connole and Brad Buxer, Michael Jackson's musical director. It is based on \"Hard Times\" by the 1980s band The Jetzons."
+      },
+      {
+        "title": "A mishap",
+        "text": "\"I wrote the hook to Hard Times. Bruce has credit on it, it was just a mishap with the copyright,\" Brad Buxer said."
+      },
+      {
+        "title": "Snowboarding",
+        "text": "Act 1 starts with Sonic snowboarding down a mountain. \"While developing, we went snowboarding a lot at a nearby resort. People kept getting injured though,\" said Yuji Naka."
+      },
+      {
+        "title": "The best",
+        "text": "GamesIndustry.biz called the IceCap music \"undoubtedly the best song of the game\", says Wikipedia."
+      }
+    ]
+  }
+}

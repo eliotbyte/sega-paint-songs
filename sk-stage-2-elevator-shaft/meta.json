@@ -1,0 +1,56 @@
+{
+  "game": "Skeleton Krew",
+  "layers": {
+    "L0": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/sk-stage-2-elevator-shaft.png",
+        "caption": "Elevator Shaft"
+      },
+      {
+        "title": "Stage 2 - Elevator Shaft",
+        "text": "This tune is named for the second level of the Mega Drive game Skeleton Krew (Core Design, 1995), Elevator Shaft: a lift full of sewage that stops at several floors. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "A face in the wall",
+        "text": "The level ends with a giant face in the wall that fires spiky snakes, say VGJUNK and Super Adventures in Gaming. The Amiga version skips this boss."
+      },
+      {
+        "title": "Passwords",
+        "text": "The Mega Drive version saves progress with passwords, says Super Adventures in Gaming. The Amiga version has none."
+      }
+    ]
+  }
+}

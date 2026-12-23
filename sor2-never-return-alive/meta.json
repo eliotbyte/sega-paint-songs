@@ -1,0 +1,84 @@
+{
+  "game": "Streets of Rage 2",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Chime",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Brass",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/sor2-never-return-alive.png",
+        "caption": "Big Ben"
+      },
+      {
+        "title": "Never Return Alive",
+        "text": "Never Return Alive is the boss music of Streets of Rage 2 (Sega, 1992). The game's table of music has it twice, once for the bosses and once more for the fight with Abadede, the wrestler."
+      },
+      {
+        "title": "One of the best boss themes",
+        "text": "Wikipedia says that the boss theme of Streets of Rage 2 is considered one of the best of the 16-bit era. A review on Square Enix Music Online called it an \"insane piece\" where the \"saw wave drills into your mind\"."
+      },
+      {
+        "title": "DJ in the clubs",
+        "text": "The music of Streets of Rage 2 was so well received, says Wikipedia, that its composer Yuzo Koshiro was invited to nightclubs to DJ the tracks."
+      }
+    ]
+  }
+}

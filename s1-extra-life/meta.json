@@ -1,0 +1,66 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Horn 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Horn 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Horn 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Horn 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Horn 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Timpani hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Timpani low",
+      "sprite": "tom"
+    },
+    {
+      "name": "Timpani deep",
+      "sprite": "mushroom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Extra Life",
+        "text": "The extra life jingle of Sonic the Hedgehog (Sega, 1991) lasts three seconds. Sonic gets an extra life by collecting 100 rings. Sega Retro lists the jingle as \"1-UP\" and credits it to Masato Nakamura."
+      },
+      {
+        "title": "Back in the sequel",
+        "text": "The 1-up jingle of Sonic the Hedgehog 2 (1992) starts all 39 of its melody notes on exactly the same beats as this one in the recordings of both games in this player, so the sequel reuses its rhythm."
+      }
+    ]
+  }
+}

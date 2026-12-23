@@ -1,0 +1,99 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L2": {
+      "name": "Guitar",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L3": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L4": {
+      "name": "Zap",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Bass 3",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L6": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "bell"
+    },
+    {
+      "name": "Noise burst",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Hit",
+      "sprite": "star"
+    },
+    {
+      "name": "Swell",
+      "sprite": "moon"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-sega-logo.png",
+        "caption": "Sega logo"
+      },
+      {
+        "title": "Sega Logo",
+        "text": "Sega Logo is the first thing you hear in Comix Zone, Sega Technical Institute's 1995 game for the Sega Genesis (the Mega Drive outside North America). It lasts about twelve seconds. According to the credits of Mega Drive Last Action Heroes, a 2010 Japanese album set, Howard Drossin wrote the music for the logo and is also the voice in it."
+      },
+      {
+        "title": "How Drossin got to Sega",
+        "text": "Before games, composer Howard Drossin played in a rock band with a major record deal. He had just scored Wolf, a game for Disney, when he handed a demo to a Disney artist who was moving to Sega. A few weeks later Roger Hector of Sega Technical Institute called him, and in June 1993 Howard started there, writing music for Sonic Spinball."
+      }
+    ]
+  }
+}

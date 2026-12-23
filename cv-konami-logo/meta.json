@@ -1,0 +1,56 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/cv-konami-logo.png",
+        "caption": "Konami logo"
+      },
+      {
+        "title": "Konami Logo",
+        "text": "This short tune plays at the Konami logo of Castlevania: Bloodlines (Konami, 1994), known in Japan as Vampire Killer. Michiru Yamane made the sound of the game."
+      },
+      {
+        "title": "First on Sega",
+        "text": "Bloodlines was the first Castlevania on a Sega console, says Sega Retro, and the first without a Belmont as the playable hero."
+      },
+      {
+        "title": "Region lock",
+        "text": "The game checks which region the console is from, says Sega Retro, but holding a button before the Konami logo appears gets past it."
+      }
+    ]
+  }
+}

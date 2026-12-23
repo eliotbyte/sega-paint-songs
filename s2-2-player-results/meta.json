@@ -1,0 +1,76 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom hi",
+      "sprite": "ring"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-2-player-results.png",
+        "caption": "Results"
+      },
+      {
+        "title": "2 Player Results",
+        "text": "The 2 Player Results tune of Sonic the Hedgehog 2 (Sega, 1992) plays after two players have raced each other. It is the first entry in the game's table of music, number 01."
+      },
+      {
+        "title": "Five ways to win",
+        "text": "In the two-player mode of Sonic the Hedgehog 2, the players are ranked in five areas, according to Wikipedia. These are score, time, the rings held at the end of a level, the total rings collected and the item boxes broken. The player who wins the most areas wins the race."
+      }
+    ]
+  }
+}

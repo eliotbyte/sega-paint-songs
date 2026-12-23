@@ -1,0 +1,97 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#1fbfa5"
+    },
+    "L9": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff70c8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Hi-hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-china-town.png",
+        "caption": "Chinatown"
+      },
+      {
+        "title": "China Town",
+        "text": "China Town is the music of Round 6 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The sixth district on its list is Chinatown, with kung fu gangs, a speeding train and a boss who changes shape into Spider-Man and Batman. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "A licensed hero",
+        "text": "Sega held the Spider-Man license at the time, for Spider-Man vs. The Kingpin, says Sega Retro. Version 1.01 of The Revenge of Shinobi made the boss the real, licensed Spider-Man."
+      },
+      {
+        "title": "Arranged",
+        "text": "The 1989 album The Super Shinobi & Works ends with an arrangement of China Town, four and a half minutes long. Chris Greening of Video Game Music Online called the tune one of Koshiro's classics."
+      }
+    ]
+  }
+}

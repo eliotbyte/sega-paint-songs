@@ -1,0 +1,80 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/green-hill.png",
+        "caption": "Green Hill"
+      },
+      {
+        "title": "Green Hill Zone",
+        "text": "Green Hill Zone is the first level of Sonic the Hedgehog (Sega, 1991) and the tune that most players remember from it. Composer Masato Nakamura told Sega in an interview that it was the first piece he wrote for the game: \"The first one was the music for the Green Hill zone. After that, I did the opening theme.\""
+      },
+      {
+        "title": "Eight months for one zone",
+        "text": "Programmer Yuji Naka says that Green Hill Zone, the first level of Sonic the Hedgehog, took him about eight months to build, because he kept starting again from scratch. It was redesigned many times so that it would please both Japanese and American players, and its checkered ground was inspired by Yu Suzuki's arcade game Space Harrier. All this is from Wikipedia."
+      },
+      {
+        "title": "Words for the tune",
+        "text": "For Sonic's 30th anniversary in 2021, Dreams Come True released a single called \"Tsugi no Se~no! De – On The Green Hill\". It finally gave the Green Hill Zone theme lyrics. Masato Nakamura, who wrote the original tune for Sonic the Hedgehog, composed the song, and his bandmate Miwa Yoshida wrote the words, according to Video Games Chronicle."
+      }
+    ]
+  }
+}

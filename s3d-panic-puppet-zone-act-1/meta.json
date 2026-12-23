@@ -1,0 +1,88 @@
+{
+  "game": "Sonic 3D Blast",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Perc 4",
+      "sprite": "bolt"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/s3d-panic-puppet-zone-act-1.png",
+        "caption": "Panic Puppet"
+      },
+      {
+        "title": "Panic Puppet Zone Act 1",
+        "text": "This is the music of Act 1 of Panic Puppet Zone, the last regular zone of the Mega Drive Sonic 3D Blast (Sega, 1996). It is also the music of the opening film. Jun Senoue composed it."
+      },
+      {
+        "title": "Twinkle Park",
+        "text": "Jun Senoue reused it in Sonic Adventure as \"Twinkle Cart\", says Sega Retro."
+      },
+      {
+        "title": "Special Stage",
+        "text": "On the demo tape it was called \"Special Stage\", says Sega Retro."
+      },
+      {
+        "title": "Cans",
+        "text": "Robotnik \"hasn't even had time to place the Flickies into robots here\", says the manual, so they wait in cans."
+      }
+    ]
+  }
+}

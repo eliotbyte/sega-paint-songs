@@ -1,0 +1,70 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-sandopolis-zone-act-1.png",
+        "caption": "Sandopolis 1"
+      },
+      {
+        "title": "Sandopolis Zone Act 1",
+        "text": "This is the music of Act 1 of Sandopolis, the desert zone of Sonic 3 & Knuckles (Sega, 1994). Its composer is not known. The US manual: \"No desert has shiftier sands than this treacherous terrain.\""
+      },
+      {
+        "title": "A new kind",
+        "text": "\"Here's the desert stage, something that hadn't appeared in the series until this point, so we were able to make it relatively free of earlier influences,\" said Takashi Iizuka."
+      },
+      {
+        "title": "Another Sandopolis",
+        "text": "Howard Drossin's 1996 album Virtual Sonic has a song called \"Sandopolis Zone\", says Sonic Retro, but it is a completely different song."
+      }
+    ]
+  }
+}

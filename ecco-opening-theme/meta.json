@@ -1,0 +1,52 @@
+{
+  "game": "Ecco the Dolphin",
+  "layers": {
+    "L0": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Opening Theme",
+        "text": "This is the first tune of the sound test of the Mega Drive Ecco the Dolphin (Sega, 1992), called the Opening Theme in the rip. No source says for sure where it plays. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Dolphin",
+        "text": "Ecco began with Hank Searls's novels Overboard and Sounding, says Sega Retro. Its working title was simply \"Dolphin\"."
+      },
+      {
+        "title": "Two years",
+        "text": "\"It took me almost two years of pleading to get them to sign up to the original Ecco,\" its creator Ed Annunziata told Sega-16."
+      }
+    ]
+  }
+}

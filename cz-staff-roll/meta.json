@@ -1,0 +1,87 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L2": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-staff-roll.png",
+        "caption": "Epilogue"
+      },
+      {
+        "title": "Staff Roll",
+        "text": "Staff Roll plays over the credits of Comix Zone, and its bass line comes from the Introduction. Before the credits, an epilogue says Sketch Turner's issue sold out on the first day and became the best-selling comic book ever, and Roadkill was given 100 pounds of mozzarella."
+      },
+      {
+        "title": "After Comix Zone",
+        "text": "Comix Zone didn't sell as well as Sega hoped, and designer Peter Morawiec says the PlayStation \"stole our thunder.\" He, programmer Adrian Stephens and Howard Drossin moved to a new Sega Technical Institute office in Burbank, but their Sonic game for the Saturn and a 3D Comix Zone never got made. Morawiec went on to co-found Luxoflux, the studio behind Vigilante 8."
+      },
+      {
+        "title": "The best lamb in town",
+        "text": "The Comix Zone credits thank, among others, \"The House\" \"for the best lamb in town!\" They also show that background artist Fei Cheng is the voice of Styx the monk, and Sue Ortlip is the voice of Mongoria."
+      }
+    ]
+  }
+}

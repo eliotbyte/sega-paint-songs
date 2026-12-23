@@ -1,0 +1,112 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    },
+    {
+      "name": "Scratch",
+      "sprite": "ring"
+    },
+    {
+      "name": "Tom hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Tom mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Tom low",
+      "sprite": "tom"
+    },
+    {
+      "name": "Low tom hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Low tom mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Low tom low",
+      "sprite": "mushroom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-staff-roll.png",
+        "caption": "Staff roll"
+      },
+      {
+        "title": "Staff Roll",
+        "text": "The staff roll of Sonic the Hedgehog 2 (Sega, 1992) is the longest piece of music in the game, 2 minutes 38 seconds in VGMPF's list."
+      },
+      {
+        "title": "A song as a gift",
+        "text": "Masato Nakamura, the composer of Sonic the Hedgehog 2, wrote a song called \"Sweet Sweet Sweet\" for Dreams Come True's 1992 album The Swinging Star. According to Wikipedia, he meant it as an alternate ending theme and a gift for the game's developers. In 2006, the singer Akon remixed it for the game Sonic the Hedgehog."
+      },
+      {
+        "title": "Seven sound assistants",
+        "text": "The credits of Sonic the Hedgehog 2 name Masato Nakamura as music composer and Tomoyuki Shimada as sound programmer. They also list seven sound assistants under nicknames, such as Macky, Jimita and Ippo. Wikipedia adds that five or six people converted Nakamura's music for the Genesis."
+      }
+    ]
+  }
+}

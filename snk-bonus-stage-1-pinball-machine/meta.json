@@ -1,0 +1,66 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-bonus-stage-1-pinball-machine.png",
+        "caption": "Glowing Spheres"
+      },
+      {
+        "title": "Bonus Stage 1 (Pinball Machine)",
+        "text": "This is the music of a bonus stage of Sonic 3 & Knuckles (Sega, 1994): a pinball machine of bumpers, flippers and glowing spheres, with a laser rising from below. Sonic Retro thinks Miyoko Takaoka of Cube wrote it."
+      },
+      {
+        "title": "35 rings",
+        "text": "Bonus stages open at a Star Post, says Sonic Retro. This one needs between 35 and 49 rings."
+      }
+    ]
+  }
+}

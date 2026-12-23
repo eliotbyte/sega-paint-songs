@@ -1,0 +1,52 @@
+{
+  "game": "The Adventures of Batman & Robin",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/bm-moving-trucks.png",
+        "caption": "A moving truck"
+      },
+      {
+        "title": "Moving Trucks",
+        "text": "Moving Trucks is a tune of the Mega Drive The Adventures of Batman & Robin (Sega, 1995) that a fan's track list, matched to the rip by order and length, calls \"On The Road\". Where it plays is not confirmed. Jesper Kyd composed it."
+      },
+      {
+        "title": "Contra",
+        "text": "Hardcore Gamer found that the game \"feels far more like a Contra game than anything else\"."
+      }
+    ]
+  }
+}

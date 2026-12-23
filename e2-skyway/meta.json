@@ -1,0 +1,61 @@
+{
+  "game": "Ecco: The Tides of Time",
+  "layers": {
+    "L0": {
+      "name": "Bell 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bell 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bell 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 17",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 19",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/e2-skyway.png",
+        "caption": "Skyway"
+      },
+      {
+        "title": "Skyway",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Skyway, a level of the future. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "In the sky",
+        "text": "In the future of Ecco: The Tides of Time, the oceans are linked by waterways in the sky, says Sega Retro, and dolphins fly with sacs of helium and the power of the mind."
+      }
+    ]
+  }
+}

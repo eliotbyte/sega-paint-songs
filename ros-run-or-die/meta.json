@@ -1,0 +1,74 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-run-or-die.png",
+        "caption": "Round 3"
+      },
+      {
+        "title": "Run or Die",
+        "text": "Run or Die is the music of Round 3-2 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. At the military base, this scene is on an air carrier where touching an air lock kills. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "A brain",
+        "text": "The boss of the military base is a supercomputer with a human brain inside, says Sega Retro."
+      },
+      {
+        "title": "Short",
+        "text": "On the 1989 album The Super Shinobi & Works, Run or Die lasts just 1:10."
+      }
+    ]
+  }
+}

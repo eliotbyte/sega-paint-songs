@@ -1,0 +1,38 @@
+{
+  "game": "Ecco the Dolphin",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Unused (Sound Test 12)",
+        "text": "This eleven-second tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is in the sound test, but the game never plays it, says the rip. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Funky bass",
+        "text": "\"The Genesis had a particular music type which was funky and bass driven,\" wrote Scott Demers. In Ecco, the heavy bass is \"used for atmosphere and emotion instead.\""
+      }
+    ]
+  }
+}

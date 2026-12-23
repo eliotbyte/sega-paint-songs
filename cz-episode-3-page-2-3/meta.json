@@ -1,0 +1,82 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-3-page-2-3.png",
+        "caption": "The bomb"
+      },
+      {
+        "title": "Episode 3, Page 2-3",
+        "text": "Episode 3, Page 2-3 is the slowest song in Comix Zone, about 70 beats a minute, and the last of the page songs. On the final page, Sketch Turner finds a nuclear bomb ready to launch, and General Alissa Cyan flies in. \"Stay put, I gotta defuse this thing!\" she says. The same music comes back note for note as the Ending Theme."
+      },
+      {
+        "title": "The voice of Alissa",
+        "text": "General Alissa Cyan, who guides Sketch Turner by radio through Comix Zone, is voiced by Deborah Costa, according to the game's credits. Alissa is sure Sketch was sent to save her world, whatever he says."
+      }
+    ]
+  }
+}

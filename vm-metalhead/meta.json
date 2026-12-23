@@ -1,0 +1,52 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#2fb8e8"
+    },
+    "L1": {
+      "name": "Brass",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L3": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#e6b800"
+    },
+    "L4": {
+      "name": "Guitar",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L5": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-metalhead.png",
+        "caption": "Metalhead"
+      },
+      {
+        "title": "Day 2: Metalhead",
+        "text": "Metalhead is Day 2 of Vectorman (BlueSky Software, 1995), an unusual stage seen from above that is just a boss fight. Vectorman has a special form for it."
+      },
+      {
+        "title": "Three days from above",
+        "text": "Only three days of Vectorman are seen from above, Days 2, 7 and 11, says Sega Retro. Electronic Gaming Monthly wrote in 1995 that these levels \"aren't very long but they do break up the monotony of the game\"."
+      }
+    ]
+  }
+}

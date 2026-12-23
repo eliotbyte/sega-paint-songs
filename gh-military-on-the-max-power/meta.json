@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Military on the Max-Power",
+        "text": "Military on the Max-Power is the music of Stage 1 of Gunstar Heroes (Treasure, 1993), the Ancient Ruins, by the order of the game's music table. The Empire Army storms a village of tiny natives there, looking for a gem. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A favorite",
+        "text": "Reviewing the 2017 vinyl of Gunstar Heroes, Anime Inferno named the first stage's theme a favorite: it \"combines some really ambitious melodic arcs that drive the action extremely hard.\""
+      },
+      {
+        "title": "Four weapons",
+        "text": "Gunstar Heroes has four weapons, Force, Lightning, Chaser and Fire. Any two can be combined, says Sega Retro, which gives 14 kinds of shot."
+      }
+    ]
+  }
+}

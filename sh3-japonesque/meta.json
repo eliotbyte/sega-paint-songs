@@ -1,0 +1,88 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/round-1.png",
+        "caption": "Round 1"
+      },
+      {
+        "title": "Japonesque",
+        "text": "Japonesque is the music of Round 1-1 of Shinobi III: Return of the Ninja Master (Sega, 1993), the forest where the game begins. The fan shrine RQ87 hears it again in Round 6-1, a canyon climb where Joe jumps from rock to rock. Sega Retro credits it to Hirofumi Murasaki."
+      },
+      {
+        "title": "Raced again in 2012",
+        "text": "Hirofumi Murasaki's credit for Japonesque comes from the soundtrack of Sonic & All-Stars Racing Transformed, says Sega Retro. That Sega racing game of 2012 lists him as the composer in its own soundtrack credits."
+      }
+    ]
+  }
+}

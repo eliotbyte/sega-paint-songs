@@ -1,0 +1,51 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/cv-bonds-of-brave-men.png",
+        "caption": "Player select"
+      },
+      {
+        "title": "Bonds of Brave Men (Character Selection)",
+        "text": "Bonds of Brave Men is the music of the character select screen of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki. The two heroes are John Morris and Eric Lecarde. Michiru Yamane composed it."
+      },
+      {
+        "title": "The whip",
+        "text": "John Morris, son of the Quincy Morris who fought Dracula in 1897, carries the whip Vampire Killer, says Sega Retro. The Belmonts cannot touch it until 1999."
+      },
+      {
+        "title": "The spear",
+        "text": "Eric Lecarde of Segovia fights with the Alcarde Spear, a gift to his family from Alucard, says Sega Retro. Elizabeth Bartley had turned his girlfriend into a vampire."
+      }
+    ]
+  }
+}

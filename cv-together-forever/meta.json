@@ -1,0 +1,52 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/cv-together-forever.png",
+        "caption": "Ending"
+      },
+      {
+        "title": "Together Forever (Ending Theme)",
+        "text": "Together Forever is the ending music of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
+      },
+      {
+        "title": "Never in full",
+        "text": "The game never plays Together Forever to the end, says the Castlevania Wiki, even with the longer scenes of Expert mode. Only the sound test does."
+      }
+    ]
+  }
+}

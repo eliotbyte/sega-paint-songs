@@ -1,0 +1,52 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Slap bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Chime 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Chime 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Continue",
+        "text": "The Continue screen of Sonic the Hedgehog (Sega, 1991) has a short tune of about nine seconds. Sega Retro credits it to Masato Nakamura. According to Wikipedia, Sonic earns continues in the bonus stages by collecting 50 rings."
+      },
+      {
+        "title": "Back in the sequel",
+        "text": "The Continue tune of Sonic the Hedgehog 2 (1992) starts all 101 of its melody notes on exactly the same beats as this one in the recordings of both games in this player, so the sequel reuses its rhythm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "game": "Contra: Hard Corps",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums 1",
+      "role": "sample",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums 2",
+      "role": "sample",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums 3",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 3",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 2",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 9",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/chc-gekokujoh-norakura.png",
+        "caption": "Airship boss"
+      },
+      {
+        "title": "Gekokujoh Norakura",
+        "text": "Gekokujoh Norakura plays in the second half of the Dog Fight stage of Contra: Hard Corps (Konami, 1994) and in the first half of the Missile stage, according to a Japanese fan wiki."
+      },
+      {
+        "title": "A return match",
+        "text": "On the way to the Missile stage, the robot Takedder comes back with new forms and moves, the director wrote: \"a greater sense of progression to the stage than simply having a boss at the end\"."
+      }
+    ]
+  }
+}

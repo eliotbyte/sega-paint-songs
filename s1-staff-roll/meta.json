@@ -1,0 +1,88 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Timpani hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Timpani mid",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/s1-staff-roll.png",
+        "caption": "The end"
+      },
+      {
+        "title": "Staff Roll",
+        "text": "The staff roll of Sonic the Hedgehog (Sega, 1991) is the longest piece of music after Scrap Brain Zone, 2 minutes in VGMPF's list. It uses the same pitched noise for its drums as Marble Zone, where the Genesis's noise generator follows the third tone channel."
+      },
+      {
+        "title": "Credited as Jimita and Macky",
+        "text": "The credits of Sonic the Hedgehog read \"Sound Produce: Masato Nakamura\" and \"Sound Program: Jimita, Macky\". Jimita and Macky are the programmers Hiroshi Kubota and Yukifumi Makino. Wikipedia says they were credited under nicknames because of company policy."
+      },
+      {
+        "title": "An uplifting finish",
+        "text": "Masato Nakamura, the composer of Sonic the Hedgehog, told Sega that he wanted to \"tie it all together with an uplifting theme for the end credits\". He also said that he wanted the game to feel cinematic, like a movie."
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-final-boss.png",
+        "caption": "Final boss"
+      },
+      {
+        "title": "Final Boss",
+        "text": "This is the Final Boss music of Sonic 3 & Knuckles (Sega, 1994), from the Death Egg. Its composer is not known."
+      },
+      {
+        "title": "Not sure",
+        "text": "A fan told Howard Drossin it was the best boss arrangement he had heard. \"It was a long time ago. I don't remember all of the tracks. I'd like to say yes, but i could be wrong,\" Drossin answered."
+      },
+      {
+        "title": "Again",
+        "text": "The tune came back in Sonic Generations and in Sonic the Hedgehog 4: Episode II, says Sonic Retro."
+      }
+    ]
+  }
+}

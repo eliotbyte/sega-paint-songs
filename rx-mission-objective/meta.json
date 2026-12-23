@@ -1,0 +1,42 @@
+{
+  "game": "Ranger X",
+  "layers": {
+    "L0": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/rx-mission-objective.png",
+        "caption": "Mission briefing"
+      },
+      {
+        "title": "Mission Objective",
+        "text": "This tune of Ranger X (Sega, 1993) is called Mission Objective in the rip, but no source says where it plays. Each stage of the game opens with a 3D wireframe picture of the targets to destroy. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Targets",
+        "text": "In every stage of Ranger X, all the targets shown on the radar must be destroyed, says Wikipedia. Only then does the boss come."
+      }
+    ]
+  }
+}

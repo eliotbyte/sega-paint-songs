@@ -1,0 +1,108 @@
+{
+  "game": "Alien Soldier",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc 1",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Snare 4",
+      "sprite": "snare"
+    },
+    {
+      "name": "Cymbal 1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc pitched 4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc pitched 2",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc pitched 1",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Cymbal 2",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/as-epsilons-ally.png",
+        "caption": "Stage 12"
+      },
+      {
+        "title": "Epsilons-Ally",
+        "text": "Epsilons-Ally is the middle music of level 2 of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. A Japanese fan's track list hears it from stage 12 on. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A teddy bear",
+        "text": "A fan wiki ties the tune to the stage of a teddy bear ally, whom the giant lobster throws overboard from a speedboat."
+      },
+      {
+        "title": "On a par",
+        "text": "Sega-16 found the music on a par with Gunstar Heroes, and gave the game 9 out of 10."
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/sh3-hassou.png",
+        "caption": "A middle boss"
+      },
+      {
+        "title": "Hassou!",
+        "text": "Hassou! is the music of the middle bosses of Shinobi III: Return of the Ninja Master (Sega, 1993), the fights halfway through a round, says Sega Retro. RQ87 also hears it in the boss battle of Round 6."
+      },
+      {
+        "title": "A boomerang samurai",
+        "text": "The first middle boss of Shinobi III is the last samurai of the cave in Round 1, whose thrown weapon flies back like a boomerang, says RQ87."
+      },
+      {
+        "title": "Feathers and a swordsman",
+        "text": "In Round 6 of Shinobi III, shooting at falling feathers summons a flying swordsman as the middle boss. He speeds up as he takes damage, says RQ87."
+      }
+    ]
+  }
+}

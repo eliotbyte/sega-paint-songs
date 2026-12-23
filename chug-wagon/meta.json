@@ -1,0 +1,69 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM Drums",
+      "role": "perc",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [
+    {
+      "name": "Guitar chug",
+      "sprite": "skull"
+    },
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/skitchin/washington.png",
+        "caption": "Race 7 · Washington, D.C."
+      },
+      {
+        "title": "Chug Wagon",
+        "text": "Guitarists call a palm-muted riff a \"chug,\" and that's the sound of the guitar sample in Chug Wagon. The song plays in Washington, D.C., the seventh race in Skitchin', a 5.9-mile course whose password is CAPITAL."
+      },
+      {
+        "title": "Toning down the violence",
+        "text": "In December 1993, the US Senate held hearings on violent video games, and EA toned down the violence in Skitchin' several times. Designer Dave Warfield says that if the game had gone through Nintendo, \"I'm pretty sure we wouldn't have passed.\""
+      }
+    ]
+  }
+}

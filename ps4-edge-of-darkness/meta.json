@@ -1,0 +1,85 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1 F4",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1 L5",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 1 L8",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1 L8",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 1 L11",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1 L11",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 1 L15",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1 L15",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/ps4-edge-of-darkness.png",
+        "caption": "The Edge"
+      },
+      {
+        "title": "Edge of Darkness",
+        "text": "Edge of Darkness is the music of The Edge, the last dungeon of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Mile",
+        "text": "A wave of black energy from The Edge kills everyone in the nearby village of Mile, says the Phantasy Star Wiki."
+      }
+    ]
+  }
+}

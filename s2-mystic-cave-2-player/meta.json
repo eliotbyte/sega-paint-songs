@@ -1,0 +1,92 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Low tom hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Low tom mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Low tom low",
+      "sprite": "mushroom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-mystic-cave-2-player.png",
+        "caption": "Mystic Cave, 2 players"
+      },
+      {
+        "title": "Mystic Cave (2 Player)",
+        "text": "Mystic Cave Zone is one of the three levels of the two-player race in Sonic the Hedgehog 2 (Sega, 1992), and this is the music for it, a separate arrangement. Sega Retro lists it as number 03 in the game's table of music."
+      },
+      {
+        "title": "Split screen",
+        "text": "The two-player mode of Sonic the Hedgehog 2 took six months to develop, says Wikipedia. Two players race on a split screen and are ranked in five ways, by score, time, rings and item boxes."
+      },
+      {
+        "title": "One of the joys",
+        "text": "The two-player tunes of Sonic the Hedgehog 2 are \"one of my greatest joys about the soundtrack\", wrote the Sonic Stadium reviewer BlitzChris in 2010."
+      }
+    ]
+  }
+}

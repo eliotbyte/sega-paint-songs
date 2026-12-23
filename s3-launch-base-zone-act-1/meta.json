@@ -1,0 +1,116 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Cymbal 2",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Perc 8",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Crash 3",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 6 a",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 6 b",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 4 a",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 4 b",
+      "sprite": "snare"
+    },
+    {
+      "name": "Crash 4",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 6",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-launch-base-zone-act-1.png",
+        "caption": "Launch Base 1"
+      },
+      {
+        "title": "Launch Base Zone Act 1",
+        "text": "This is the music of Act 1 of Launch Base, the last zone of Sonic 3, in Sonic 3 & Knuckles (Sega, 1994). No one is credited for it. Sonic Retro thinks it may come from Michael Jackson's team, since Sonic Origins replaced it."
+      },
+      {
+        "title": "Go",
+        "text": "The tune uses Run-D.M.C. saying \"Go\" from \"Peter Piper\", says Sonic Retro."
+      },
+      {
+        "title": "The last chance",
+        "text": "The US manual of Sonic 3: \"You're getting close to where Dr. Robotnik is repairing his Death Egg ship. This is your last chance to stop the Doc's evil scheme.\""
+      }
+    ]
+  }
+}

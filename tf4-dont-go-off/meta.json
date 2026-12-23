@@ -1,0 +1,66 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth bass 5",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/course-select.png",
+        "caption": "Course Select"
+      },
+      {
+        "title": "Don't Go Off (Course Select)",
+        "text": "Don't Go Off is the music of the course select of Thunder Force IV (Technosoft, 1992), where the player picks the order of the first four stages. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Any order",
+        "text": "\"The first part of the game consists of four different landscape levels and its up to you to decide the order in which to play them,\" said MegaTech."
+      },
+      {
+        "title": "Jazz fusion",
+        "text": "A review of the 2014 soundtrack CD heard a jazz fusion tune in it."
+      }
+    ]
+  }
+}

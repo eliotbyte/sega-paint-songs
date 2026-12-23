@@ -1,0 +1,71 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L1": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Guitar 5",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-1-page-2-1-feed-my-disease.png",
+        "caption": "The sewers"
+      },
+      {
+        "title": "Page 2-1 (Feed My Disease)",
+        "text": "Episode 1, Page 2-1 starts the second page of Comix Zone, which takes Sketch Turner down into the sewers. \"Yuck, it's wet in here!\" he says. Hardcore Gaming 101 finds the mutants in New York's sewers a little like the Teenage Mutant Ninja Turtles. Roadkill recorded the song as \"Feed My Disease,\" the second track on their CD."
+      },
+      {
+        "title": "What the mutants eat",
+        "text": "Deep in the sewers of Comix Zone, Sketch Turner works out why the place is full of little crawlers. \"The mutants need these crawlers for food!\" he says, and then wonders what they're feeding. The answer is a breeding ground full of hungry newborn mutants."
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "game": "Contra: Hard Corps",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums 1",
+      "role": "sample",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums 2",
+      "role": "sample",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums 3",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 8",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 3",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 9",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/chc-yoru-no-nikusyokujyu.png",
+        "caption": "The highway"
+      },
+      {
+        "title": "Yoru no Nikusyokujyu",
+        "text": "Yoru no Nikusyokujyu is the music of the Highway stage of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki."
+      },
+      {
+        "title": "Land and air",
+        "text": "The two paths after the first stage give \"the different sense of high-speed over land and air\", wrote the director, Nobuya Nakazato, as Oh!Aji in BEEP! Mega Drive."
+      },
+      {
+        "title": "A Motoroid",
+        "text": "On one path the player rides a Motoroid, says Sega Retro, a hoverbike that turns into a walking robot shaped like an ostrich."
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Bad Ending",
+        "text": "This is the music of the bad ending of Streets of Rage 3 (Sega, 1994), by Yuzo Koshiro. The game has four endings, depending on the difficulty and on how quickly certain stages are cleared, says Wikipedia."
+      },
+      {
+        "title": "Without credits",
+        "text": "The Japanese bad ending of Streets of Rage 3 shows a photo of a devastated city and then the credits. The Western one shows only scrolling text on black, without the credits, says Wikipedia."
+      }
+    ]
+  }
+}

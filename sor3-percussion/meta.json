@@ -1,0 +1,71 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-percussion.png",
+        "caption": "Stage 3"
+      },
+      {
+        "title": "Percussion",
+        "text": "Percussion is the music of Stage 3 of Streets of Rage 3 (Sega, 1994), the construction site of District K, according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "A Peter Gunn remix",
+        "text": "Don Kotowski of Video Game Music Online called Percussion \"the unusual Peter Gunn remix\", after the famous Henry Mancini theme."
+      },
+      {
+        "title": "Framed",
+        "text": "On the construction site of Streets of Rage 3, Axel has just been framed for the kidnapping of a general named Petrov, says Sega Retro, and the way out is to the top of the unfinished building."
+      }
+    ]
+  }
+}

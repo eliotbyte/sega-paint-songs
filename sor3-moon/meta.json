@@ -1,0 +1,80 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-moon.png",
+        "caption": "The skyscraper"
+      },
+      {
+        "title": "Moon",
+        "text": "Moon is the music of the second part of Stage 5 of Streets of Rage 3 (Sega, 1994), Mr. X's skyscraper, according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "Unpleasant on purpose",
+        "text": "Don Kotowski of Video Game Music Online said Moon, Cycle I and Cycle II \"throw listeners into endless loops of intentionally unpleasant phrases\"."
+      },
+      {
+        "title": "A robot boss",
+        "text": "The boss of Stage 5 of Streets of Rage 3 is Robo X, a robot that looks like Mr. X, says Sega Retro. In the West it is called Robot X."
+      }
+    ]
+  }
+}

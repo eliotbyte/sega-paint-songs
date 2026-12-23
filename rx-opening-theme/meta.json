@@ -1,0 +1,91 @@
+{
+  "game": "Ranger X",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 1",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 2",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 3",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 4",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 17",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/rx-opening-theme.png",
+        "caption": "The opening"
+      },
+      {
+        "title": "Opening Theme",
+        "text": "This is the opening music of Ranger X (Sega, 1993), made by the studio Gau Entertainment and called Ex-Ranza in Japan. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Rock",
+        "text": "Yoshinobu Hiraiwa wanted lively action music with a darker, sometimes surreal edge, says the 1993 developer interview. Seeing the colors of the game led him to rock and progressive rock."
+      },
+      {
+        "title": "Working titles",
+        "text": "Before it was Ranger X, the game was called Transa Banker and Esparanza, says Sega Retro."
+      }
+    ]
+  }
+}

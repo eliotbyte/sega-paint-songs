@@ -1,0 +1,87 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Hi-hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-the-ninja-master.png",
+        "caption": "The final boss"
+      },
+      {
+        "title": "The Ninja Master",
+        "text": "The Ninja Master is the music of the final boss of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. Joe must beat the leader of Neo Zeed before Naoko dies in his trap. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Too hard",
+        "text": "Dragon magazine found the final boss of The Revenge of Shinobi too difficult, says Wikipedia."
+      },
+      {
+        "title": "Streets of Rage next",
+        "text": "The director, Noriyoshi Oba, liked Yuzo Koshiro's music so much that he asked him to score Streets of Rage, says Wikipedia."
+      }
+    ]
+  }
+}

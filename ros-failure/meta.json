@@ -1,0 +1,53 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Failure",
+        "text": "This is the jingle of The Revenge of Shinobi (Sega, 1989) for a life lost, by Yuzo Koshiro. It lasts about seven seconds."
+      },
+      {
+        "title": "Mijin",
+        "text": "The jutsu of Mijin blows Joe up, says Sega Retro. It costs a life, but he comes back with full health and a new jutsu."
+      }
+    ]
+  }
+}

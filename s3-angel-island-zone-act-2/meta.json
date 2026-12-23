@@ -1,0 +1,96 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Tom a",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom b",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom d",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-angel-island-zone-act-2.png",
+        "caption": "Angel Island 2"
+      },
+      {
+        "title": "Angel Island Zone Act 2",
+        "text": "This is the music of Act 2 of Angel Island, the first zone of Sonic 3 & Knuckles (Sega, 1994). Its composer is not known."
+      },
+      {
+        "title": "San Francisco",
+        "text": "Angel Island is named after an island near San Francisco, where the American team of Sega Technical Institute worked, says Sonic Retro."
+      },
+      {
+        "title": "Surfing in",
+        "text": "Sonic was first meant to surf onto the island alone, without Tails or the Chaos Emeralds, says Sonic Retro. Code and graphics for it are still in the game, unused."
+      },
+      {
+        "title": "A bridge",
+        "text": "At the end of Act 2, Knuckles breaks a bridge, and Sonic and Tails fall into Hydrocity, says Sonic Retro."
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/gh-the-end-of-the-battle-to-out-world.png",
+        "caption": "Ending"
+      },
+      {
+        "title": "The End of the Battle -To Out World-",
+        "text": "The End of the Battle is known as the ending music of Gunstar Heroes (Treasure, 1993). On the 1993 arranged album its subtitle reads \"to our world\". Norio Hanzawa composed it."
+      },
+      {
+        "title": "All the themes",
+        "text": "Anime Inferno heard the ending of Gunstar Heroes build up through \"what I affectionately refer to as Green's Redemption theme\", then a \"hyper-kinetic ending theme\" that \"joyfully reprises many of the individual levels' themes\"."
+      },
+      {
+        "title": "Sales",
+        "text": "Gunstar Heroes sold about 70,000 copies in Japan and about 200,000 abroad, says Wikipedia."
+      }
+    ]
+  }
+}

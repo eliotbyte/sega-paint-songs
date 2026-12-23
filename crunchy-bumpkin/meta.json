@@ -1,0 +1,83 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM Lead",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM Drums 1",
+      "role": "perc",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM Drums 2",
+      "role": "perc",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Guitar chug",
+      "sprite": "skull"
+    },
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/skitchin/los-angeles.png",
+        "caption": "Race 6 · Los Angeles"
+      },
+      {
+        "title": "Crunchy Bumpkin",
+        "text": "Crunchy Bumpkin is one of only three Skitchin' songs with an FM lead playing over the band. The other two are Loser and the Title Screen music. Crunchy Bumpkin plays in Los Angeles, the sixth race, a 4.8-mile course whose password is STARS."
+      },
+      {
+        "title": "The inline skating boom",
+        "text": "In the early '90s, inline skates were a craze. US sales grew from $22 million in 1989 to over $70 million in 1990. Emergency rooms treated 37,000 skaters in 1993 and expected 83,000 in 1994."
+      },
+      {
+        "title": "Why FIFA Soccer sounds techno",
+        "text": "Programmer Brian Plank, who is also in Skitchin's credits, is the reason FIFA Soccer has a techno soundtrack. The producer wanted the brass you hear on TV sports shows, but Brian told composer Jeff van Dyck to follow his own instincts instead."
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "game": "Ristar",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Concentration",
+        "text": "Concentration plays before the boss fights of Ristar (Sega, 1995) and in Round 7-1, Castle Greedy, says Sega Retro. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "A mech",
+        "text": "In Castle Greedy, Inonis fights in a one-eyed mech, says Sega Retro, with a boomerang, turrets and a plasma cannon."
+      },
+      {
+        "title": "A falling bird",
+        "text": "Play this tune in the sound test, says Sega Retro, and the bird on the screen falls off."
+      }
+    ]
+  }
+}

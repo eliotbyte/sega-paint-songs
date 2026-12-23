@@ -1,0 +1,58 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Omake 1",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Ten",
+        "text": "The game hides ten bonus tunes. The 2021 CD gives them a disc of their own, with an arrangement from Thunder Force AC."
+      }
+    ]
+  }
+}

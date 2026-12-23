@@ -1,0 +1,80 @@
+{
+  "game": "Streets of Rage 2",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/sor2-under-logic.png",
+        "caption": "Round 4"
+      },
+      {
+        "title": "Under Logic",
+        "text": "Under Logic plays in Round 4-1 of Streets of Rage 2 (Sega, 1992), the first half of the fourth stage, says Sega Retro's table of music. On the 1993 soundtrack album it is a short track of 1 minute 58 seconds."
+      },
+      {
+        "title": "The art of the stages",
+        "text": "Ayano Koshiro retouched many of the backgrounds in Streets of Rage 2 herself, but she singled out those of Satoshi Nakai. She was amazed, she said, by the \"atmosphere of pipes and rust\" he drew with such a limited color palette."
+      }
+    ]
+  }
+}

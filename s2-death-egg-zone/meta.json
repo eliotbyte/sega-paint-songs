@@ -1,0 +1,76 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-death-egg-zone.png",
+        "caption": "Death Egg"
+      },
+      {
+        "title": "Death Egg Zone",
+        "text": "Death Egg Zone is the last level of Sonic the Hedgehog 2 (Sega, 1992). The Death Egg is Dr. Robotnik's space station, which needs the Chaos Emeralds to run, according to Wikipedia. VGMPF lists the tune at 1 minute 52 seconds."
+      },
+      {
+        "title": "The part you never hear",
+        "text": "In the Sonic Stadium Soundtrack Squad Review (2010), the reviewer JezMM said that the part heard in the game is great, but \"the unused portion of the song is just weird\"."
+      }
+    ]
+  }
+}

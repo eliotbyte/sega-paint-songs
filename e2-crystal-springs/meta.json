@@ -1,0 +1,79 @@
+{
+  "game": "Ecco: The Tides of Time",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 16",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 17",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 19",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/e2-crystal-springs.png",
+        "caption": "Crystal Springs"
+      },
+      {
+        "title": "Crystal Springs",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Crystal Springs, the level that follows Home Bay at the start of the game. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "No more powers",
+        "text": "Ecco: The Tides of Time picks up right after the first game, says Sega Retro. An earthquake takes away the powers the Asterite gave Ecco, and he needs air again."
+      },
+      {
+        "title": "Cracked glyphs",
+        "text": "The crystal glyphs of the series hold messages and keys. In The Tides of Time, says Sega Retro, some of them are cracked and must be put back together."
+      }
+    ]
+  }
+}

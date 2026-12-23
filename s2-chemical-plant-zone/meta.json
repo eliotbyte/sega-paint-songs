@@ -1,0 +1,70 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Brass",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-chemical-plant-zone.png",
+        "caption": "Chemical Plant"
+      },
+      {
+        "title": "Chemical Plant Zone",
+        "text": "Chemical Plant Zone is the second level of Sonic the Hedgehog 2 (Sega, 1992). VGMPF lists its tune at just over two minutes."
+      },
+      {
+        "title": "A convincing slap bass",
+        "text": "In the Sonic Stadium Soundtrack Squad Review of 2010, the reviewer T-BIRD praised Chemical Plant Zone for \"an incredibly convincing slap-bass synthesised by Nakamura-san\", meaning the composer Masato Nakamura. JezMM and Extaticus both named it their favorite tune on the Genesis version."
+      },
+      {
+        "title": "Back in 2017",
+        "text": "Sega Retro lists Masato Nakamura's music for Chemical Plant Zone among his credits in Sonic Mania (2017), a new game that brought the old zone back."
+      }
+    ]
+  }
+}

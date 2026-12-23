@@ -1,0 +1,56 @@
+{
+  "game": "Skeleton Krew",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Hi-hat",
+      "role": "perc",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 1",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Pad 2",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/sk-opening-theme.png",
+        "caption": "Spine"
+      },
+      {
+        "title": "Opening Theme",
+        "text": "Opening Theme is named for the opening of the Mega Drive game Skeleton Krew (Core Design, 1995), an isometric shooter for two players. Nathan McCree composed it."
+      },
+      {
+        "title": "Floodlights",
+        "text": "The opening shows off effects advanced for the time, says Sega Retro: tilting sprites and fake floodlights."
+      },
+      {
+        "title": "Mega Drive only",
+        "text": "The Amiga versions have a different score, by Martin Iveson. This music is only on the Mega Drive."
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L2": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L5": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-2-page-1-1.png",
+        "caption": "The Himalayas"
+      },
+      {
+        "title": "Episode 2, Page 1-1",
+        "text": "Episode 2, Page 1-1 opens \"Welcome to the Temple,\" the second episode of Comix Zone, in the snowy Himalayas. \"What's this, the Rockies?\" Sketch Turner asks. General Alissa Cyan radios that a village here has been lost to the mutants, and she suspects Mortus has a secret training ground nearby."
+      },
+      {
+        "title": "More than chiptune",
+        "text": "Howard Drossin wrote the Comix Zone music with GEMS, the sound driver Sega of America's games used on the Genesis. He wanted to show that the console could do more than chiptune, so he wrote rock songs for its FM chip."
+      },
+      {
+        "title": "A big fan at Sonic Team",
+        "text": "Comix Zone has been re-released many times, on the Wii, Xbox 360, PlayStation 3, Steam, phones and the Genesis Mini. Sonic Team's Yojiro Ogawa was a \"huge fan\" of the game and pushed for it to be hidden in the Japanese Sonic Mega Collection in 2002."
+      }
+    ]
+  }
+}

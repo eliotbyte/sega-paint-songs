@@ -1,0 +1,66 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth bass 4",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/tf4-evil-destroyer.png",
+        "caption": "Gargoyle Diver"
+      },
+      {
+        "title": "Evil Destroyer (Stage 1 Boss)",
+        "text": "Evil Destroyer is the boss music of Stage 1 of Thunder Force IV (Technosoft, 1992), for Gargoyle Diver. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Easy",
+        "text": "StrategyWiki calls Gargoyle Diver \"a rather easy boss\": shoot the blue core in its stomach and dodge the foam clouds it spits."
+      },
+      {
+        "title": "A new crew",
+        "text": "Only the sound team carried over from Thunder Force III, says Wikipedia. The rest had ported the pinball game Devil's Crush."
+      }
+    ]
+  }
+}

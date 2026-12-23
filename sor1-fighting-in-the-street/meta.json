@@ -1,0 +1,79 @@
+{
+  "game": "Streets of Rage",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Clap",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/round-1.png",
+        "caption": "Round 1"
+      },
+      {
+        "title": "Fighting in the Street",
+        "text": "Fighting in the Street is the music of Round 1 of Streets of Rage (Sega, 1991), the City Street. It is the longest stage tune on the 1991 soundtrack album, at 4 minutes 52 seconds."
+      },
+      {
+        "title": "Learned in the clubs",
+        "text": "Yuzo Koshiro wrote that while making Streets of Rage he went to a club near the US Army's Yokota Air Base all the time. The hip hop and R&B played there, he said, had a particularly big influence on him."
+      },
+      {
+        "title": "Remixed for the album",
+        "text": "The 1991 soundtrack album of Streets of Rage ends with five arranged versions of the game's tunes by Teruhei Yamasaki of Cutting Edge. Fighting in the Street is one of them."
+      }
+    ]
+  }
+}

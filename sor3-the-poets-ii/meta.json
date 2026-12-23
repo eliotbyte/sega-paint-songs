@@ -1,0 +1,80 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-the-poets-ii.png",
+        "caption": "Stage 7"
+      },
+      {
+        "title": "The Poets II",
+        "text": "The Poets II is heard twice in Streets of Rage 3 (Sega, 1994), at the end of Stage 1 and at the start of Stage 7, according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "Bikes that were cut",
+        "text": "Stage 7 of Streets of Rage 3 is an abandoned factory full of robots. Sega Retro says a motorbike ride through a wasteland was meant to come before it, and it is still in the cartridge, reachable with cheat codes."
+      },
+      {
+        "title": "Half and half",
+        "text": "Motohiro Kawashima said he and Yuzo Koshiro \"had said it would be like half and half\" on Streets of Rage 3. The 2017 vinyl credits 11 tracks to him and 16 to Koshiro."
+      }
+    ]
+  }
+}

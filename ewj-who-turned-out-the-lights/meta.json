@@ -1,0 +1,52 @@
+{
+  "game": "Earthworm Jim",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L2": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L4": {
+      "name": "Guitar 5",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Guitar 6",
+      "role": "lead",
+      "color": "#a06bff"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ewj/ewj-who-turned-out-the-lights.png",
+        "caption": "Who Turned Out the Lights?"
+      },
+      {
+        "title": "Who Turned Out the Lights?",
+        "text": "Who Turned Out the Lights? is a secret level of Earthworm Jim (Shiny Entertainment, 1994). Halfway through Level 5, Jim can jump into the red dot of a black box, and everything goes dark. Jim and his enemies are silhouettes, and only their eyes can be seen."
+      },
+      {
+        "title": "Five rooms and a pair of eyes",
+        "text": "According to Sega Retro, the secret level of Earthworm Jim called Who Turned Out the Lights? has five short rooms. In the last one, a giant pair of eyes roars and chases Jim. When he escapes, three rays of light carry him back to the place in Level 5 where he left, with all his items as they were. VGMPF credits the music to Tony Bernetich."
+      }
+    ]
+  }
+}

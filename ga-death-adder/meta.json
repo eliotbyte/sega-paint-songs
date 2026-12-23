@@ -1,0 +1,60 @@
+{
+  "game": "Golden Axe",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/ga-death-adder.png",
+        "caption": "Death Adder's castle"
+      },
+      {
+        "title": "Death Adder",
+        "text": "Death Adder is the music of Stages 6 and 7 of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip: Death Adder's castle and, in the home version only, the dungeon below it."
+      },
+      {
+        "title": "Old enemy",
+        "text": "The Japanese title is Shukuteki! Death Adder, \"Old Enemy! Death Adder\"."
+      },
+      {
+        "title": "Snakes",
+        "text": "In the arcade, Death Adder forms from snakes slithering together, says StrategyWiki. In most home versions he simply walks out of the double doors."
+      },
+      {
+        "title": "Statues",
+        "text": "In the dungeon of Stage 7, bronze statues of soldiers come alive, says StrategyWiki. Save magic for what comes next."
+      }
+    ]
+  }
+}

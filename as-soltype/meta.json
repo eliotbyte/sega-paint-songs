@@ -1,0 +1,96 @@
+{
+  "game": "Alien Soldier",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Cymbal 1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc pitched 4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc pitched 2",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc pitched 1",
+      "sprite": "bolt"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/as-soltype.png",
+        "caption": "Stage 9"
+      },
+      {
+        "title": "Soltype",
+        "text": "Soltype is the middle stage music of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. A Japanese fan's track list hears it in stages 8, 9, 13 and 23. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Two years",
+        "text": "Development took about two years, says Wikipedia. Suganami planned 100 bosses, and 26 were left."
+      },
+      {
+        "title": "Half",
+        "text": "The Mega Drive market was falling apart, Masato Maegawa told shmuplations, and the game came out with \"only about 50% of our ideas\"."
+      }
+    ]
+  }
+}

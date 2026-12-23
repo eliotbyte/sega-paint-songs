@@ -1,0 +1,84 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1 B4",
+      "sprite": "drum"
+    },
+    {
+      "name": "Perc 1 C#5",
+      "sprite": "bolt"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/ps4-laughter.png",
+        "caption": "Zio"
+      },
+      {
+        "title": "Laughter",
+        "text": "Laughter is the battle music of Phantasy Star IV (Sega, 1993) for the fights with Zio and with Lashiec, and for no one else, says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Wiped out",
+        "text": "\"My god will not tolerate any life forms in Algo! Everything must be wiped out,\" says Zio in Phantasy Star IV."
+      },
+      {
+        "title": "Lashiec",
+        "text": "Lashiec, the king beaten in the first Phantasy Star, comes back in his floating Air Castle, says the Phantasy Star Wiki, after waiting two thousand years for revenge."
+      },
+      {
+        "title": "Bass",
+        "text": "Retro XP hears the Zio battle theme as harrowing and full of bass, heavier for Alys's death at his hands."
+      }
+    ]
+  }
+}

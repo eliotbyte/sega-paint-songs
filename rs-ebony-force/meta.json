@@ -1,0 +1,91 @@
+{
+  "game": "Ristar",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 1",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 2",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums 1",
+      "role": "sample",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums 2",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 5",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/rs-ebony-force.png",
+        "caption": "The opening"
+      },
+      {
+        "title": "Ebony Force",
+        "text": "Ebony Force is the first opening theme of Ristar (Sega, 1995), before the title screen. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Two stories",
+        "text": "In the West, the tyrant Greedy has captured Ristar's father, says Sega Retro. In Japan the father is never mentioned: the Star Goddess Oruto creates Ristar."
+      },
+      {
+        "title": "Her first",
+        "text": "Ristar was Tomoko Sasaki's first game as lead composer, says Sega Retro. She later wrote \"Dreams Dreams\" for NiGHTS into Dreams."
+      }
+    ]
+  }
+}

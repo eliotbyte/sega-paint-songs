@@ -1,0 +1,104 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Perc 5",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Cymbal",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc 3 a",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3 b",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3 c",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3 d",
+      "sprite": "bolt"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-bonus-stage-3-gumball-machine.png",
+        "caption": "Gumball machine"
+      },
+      {
+        "title": "Bonus Stage 3 (Gumball Machine)",
+        "text": "This is the music of the gumball machine bonus stage of Sonic 3 & Knuckles (Sega, 1994), for players who reach a Star Post with 50 rings or more. Jun Senoue composed it; Sonic 3D credits him for it."
+      },
+      {
+        "title": "Super",
+        "text": "In Sonic 3 alone, Sonic can turn Super in this stage by jumping at the right moment as it loads, says Sonic Retro."
+      }
+    ]
+  }
+}

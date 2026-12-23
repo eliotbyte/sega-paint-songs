@@ -1,0 +1,61 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Beat Ambience",
+        "text": "Beat Ambience opens Streets of Rage 3 (Sega, 1994), the last game of the original trilogy, and a Japanese fan wiki hears it again at the start of Stage 5. Yuzo Koshiro composed it, and it is the first track of the game's 2017 vinyl album."
+      },
+      {
+        "title": "More aggressive",
+        "text": "Yuzo Koshiro wrote in the liner notes of the 2012 box set that \"with Bare Knuckle III, the sound became even more aggressive\". The house and soul of the first two games moved into the background, and hardcore techno came forward."
+      },
+      {
+        "title": "Not for everyone",
+        "text": "Don Kotowski of Video Game Music Online was hard on the title theme of Streets of Rage 3. In his words, \"there isn't a single part of this track that inspires emotionally, hooks melodically, or entertains otherwise.\""
+      }
+    ]
+  }
+}

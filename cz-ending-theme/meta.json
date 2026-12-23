@@ -1,0 +1,86 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-ending-theme.png",
+        "caption": "Ending"
+      },
+      {
+        "title": "Ending Theme",
+        "text": "Ending Theme plays after Sketch Turner defeats Mortus in Comix Zone, and it's the same music as Episode 3, Page 2-3, note for note. The game has two endings. If General Alissa Cyan dies, it calls this \"hardly an outcome worth celebrating\" and asks whether Sketch will play again \"in the hope of a better ending.\""
+      },
+      {
+        "title": "The good ending",
+        "text": "If Sketch Turner saves General Alissa Cyan in Comix Zone, she decides to come with him into our world. \"For Sketch, Alissa, and R'Kill, it was a new beginning,\" the last page says."
+      },
+      {
+        "title": "Howard Drossin after Sega",
+        "text": "Howard Drossin left Sega in December 1996, after Die Hard Arcade. He went on to Vigilante 8: 2nd Offense, Baldur's Gate II and film music, worked with RZA on Afro Samurai, and in 2009 wrote music for Sonic and the Black Knight."
+      }
+    ]
+  }
+}

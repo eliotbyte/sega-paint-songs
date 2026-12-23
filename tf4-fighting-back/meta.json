@@ -1,0 +1,70 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/strite.png",
+        "caption": "Strite"
+      },
+      {
+        "title": "Fighting Back (Stage 1A)",
+        "text": "Fighting Back is the music of the first half of Stage 1 of Thunder Force IV (Technosoft, 1992), Strite: \"a world of clouds, mountains, and waters\", says Sega Retro. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Mountains",
+        "text": "\"Panoramic mountains cut through the clouds, casting their mighty shadows upon the oceans below,\" wrote MegaTech."
+      },
+      {
+        "title": "The easiest",
+        "text": "StrategyWiki calls Strite \"the easiest level in the game\"."
+      },
+      {
+        "title": "Metal fans",
+        "text": "The sound team were heavy metal fans, says Wikipedia, and fought to make an electric guitar out of the Mega Drive's FM chip."
+      }
+    ]
+  }
+}

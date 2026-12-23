@@ -1,0 +1,72 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Perc 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Perc 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-inga-rasen.png",
+        "caption": "Stage 7 boss"
+      },
+      {
+        "title": "Inga Rasen",
+        "text": "Inga Rasen plays at the end of Stage 7 of Streets of Rage 3 (Sega, 1994), in the last fights, according to a Japanese fan wiki. Yuzo Koshiro composed it. At almost four minutes on the 1994 CD, it is one of the longest tracks there."
+      },
+      {
+        "title": "A harsh review",
+        "text": "Don Kotowski of Video Game Music Online called Inga Rasen \"little more than a collection of repeated beats and random notes\". The music of Streets of Rage 3 still divides its listeners."
+      }
+    ]
+  }
+}

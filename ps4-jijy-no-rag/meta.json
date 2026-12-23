@@ -1,0 +1,68 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Cymbal 1 L5",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Jijy no Rag",
+        "text": "Jijy no Rag plays in the comic scenes of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Hahn pays",
+        "text": "A running gag: the scholar Hahn is too timid to go alone and keeps hiring Alys and Chaz, says the Phantasy Star Wiki, and Alys charges him more each time."
+      }
+    ]
+  }
+}

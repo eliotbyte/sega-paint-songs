@@ -1,0 +1,61 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Timpani mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Timpani deep",
+      "sprite": "mushroom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-wing-fortress-zone.png",
+        "caption": "Wing Fortress"
+      },
+      {
+        "title": "Wing Fortress Zone",
+        "text": "Wing Fortress Zone is the tenth level of Sonic the Hedgehog 2 (Sega, 1992). In the game's own table of music it comes right before the unused Hidden Palace Zone tune, as number 0F."
+      },
+      {
+        "title": "Eggman's triumph",
+        "text": "In the Sonic Stadium Soundtrack Squad Review (2010), the reviewer JezMM said that the Wing Fortress Zone tune \"perfectly represents Eggman's triumphant creation\"."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "game": "Ecco the Dolphin",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/ecco-island-zone.png",
+        "caption": "Island Zone"
+      },
+      {
+        "title": "Island Zone",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called Island Zone. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Seven islands",
+        "text": "The Island Zone is \"seven islands in warmer waters\", says the game, with an octopus blocking a path."
+      }
+    ]
+  }
+}

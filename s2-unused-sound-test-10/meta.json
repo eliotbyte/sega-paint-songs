@@ -1,0 +1,88 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Brass",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Tom mid",
+      "sprite": "coin"
+    },
+    {
+      "name": "Tom low",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Unused (Sound Test 10)",
+        "text": "This tune is in Sonic the Hedgehog 2 (Sega, 1992), but the game never plays it. It is number 10 in the table of music, and Sega Retro marks it as not used. It can only be heard in the sound test."
+      },
+      {
+        "title": "Hidden Palace",
+        "text": "Sega Retro calls this tune the music of Hidden Palace Zone, a secret level that Sonic the Hedgehog 2 was meant to have. Wikipedia says the level was cut for time and cartridge space. It came back in the 2013 remake of the game. Craig Stitt, an artist on the team, made its graphics."
+      },
+      {
+        "title": "A version with an ending",
+        "text": "Wikipedia says that an earlier demo version of this tune has a proper ending where the final game's version loops. The tune is listed as \"STH2 Unused Song\" on the 2011 soundtrack album."
+      }
+    ]
+  }
+}

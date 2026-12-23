@@ -1,0 +1,38 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Tom 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Beyond Oasis Early Tune",
+        "text": "This tune is in the cartridge of Streets of Rage 3 (Sega, 1994), but the game never plays it. The name was given by a ripper, and no credits or album name it with certainty."
+      },
+      {
+        "title": "Garbage or gem?",
+        "text": "Not everyone thinks the unused music of Streets of Rage 3 was worth finding. One YouTube uploader called what he found in the ROM data \"more auditory garbage\"."
+      }
+    ]
+  }
+}

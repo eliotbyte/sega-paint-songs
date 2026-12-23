@@ -1,0 +1,52 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Guitar",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#2fb8e8"
+    },
+    "L3": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Brass 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "Brass 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-arctic-ridge.png",
+        "caption": "Arctic Ridge"
+      },
+      {
+        "title": "Day 5: Arctic Ridge / Day 9: Hydroponic Lab",
+        "text": "Arctic Ridge is Day 5 of Vectorman (BlueSky Software, 1995). The same tune, the longest of the game at 3 minutes 17 seconds in VGMPF's list, plays on Day 9, Hydroponic Lab, where the boss is the Acrobat."
+      },
+      {
+        "title": "Eye candy",
+        "text": "GamePro wrote in November 1995 that in Vectorman, \"everything, including the backgrounds, is eye candy\"."
+      }
+    ]
+  }
+}

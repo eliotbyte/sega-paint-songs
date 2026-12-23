@@ -1,0 +1,61 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1 A#4",
+      "sprite": "drum"
+    },
+    {
+      "name": "Cymbal 1 A#4",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/ps4-dezolis-field-1.png",
+        "caption": "Dezolis"
+      },
+      {
+        "title": "Dezolis Field 1",
+        "text": "Dezolis Field 1 is the music of the overworld of the ice planet Dezolis in Phantasy Star IV (Sega, 1993), while the Garuberk Tower still stands, says the Phantasy Star Wiki, a fan wiki. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "A blizzard",
+        "text": "The Garuberk Tower rose east of the town of Reshel and covered Dezolis in a blizzard, says the Phantasy Star Wiki."
+      }
+    ]
+  }
+}

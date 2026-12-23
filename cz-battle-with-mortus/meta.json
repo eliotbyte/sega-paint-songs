@@ -1,0 +1,91 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "bell"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-battle-with-mortus.png",
+        "caption": "Mortus"
+      },
+      {
+        "title": "Battle With Mortus",
+        "text": "Battle With Mortus is the music of the last fight in Comix Zone, when Mortus himself comes into the comic. He throws General Alissa Cyan into a tank of rising liquid and taunts Sketch Turner, \"What's the matter now, Sketch? Gettin' chicken?\" Its drum part has more than 550 notes, the most of any Comix Zone song."
+      },
+      {
+        "title": "The hero and the villain",
+        "text": "In Comix Zone, the hero and the villain share a voice. According to the game's credits, composer Howard Drossin voices both Sketch Turner and Mortus."
+      }
+    ]
+  }
+}

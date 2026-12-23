@@ -1,0 +1,109 @@
+{
+  "game": "Ristar",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums 1",
+      "role": "sample",
+      "color": "#1fbfa5"
+    },
+    "L9": {
+      "name": "Drums 2",
+      "role": "sample",
+      "color": "#ff70c8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 3",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Hi-hat 1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Hi-hat 3",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Hi-hat 4",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/rs-crying-world.png",
+        "caption": "Automaton"
+      },
+      {
+        "title": "Crying World",
+        "text": "Crying World is the music of Round 6-1 of Ristar (Sega, 1995), the planet Automaton. It is the only stage tune not by Tomoko Sasaki: Masafumi Ogata composed it."
+      },
+      {
+        "title": "Black holes",
+        "text": "In the West, Automaton is Greedy's robot factory, says Sega Retro. In Japan it is a research center for artificial black holes."
+      },
+      {
+        "title": "Hip hop",
+        "text": "The Greatest Game Music heard heavy hip hop rhythms in Crying World, under a shadowy, playful melody."
+      }
+    ]
+  }
+}

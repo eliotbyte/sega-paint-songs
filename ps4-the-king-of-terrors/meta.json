@@ -1,0 +1,66 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc 1 A#4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick 1 A#4",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/ps4-the-king-of-terrors.png",
+        "caption": "Dark Force"
+      },
+      {
+        "title": "The King of Terrors",
+        "text": "The King of Terrors is the music of the three fights with Dark Force in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Three times",
+        "text": "Dark Force is fought three times in Phantasy Star IV, says the Phantasy Star Wiki, stronger each time. In the first and third games it was the final boss."
+      }
+    ]
+  }
+}

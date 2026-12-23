@@ -1,0 +1,76 @@
+{
+  "game": "Streets of Rage",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/sor1-stealthy-steps.png",
+        "caption": "The factory"
+      },
+      {
+        "title": "Stealthy Steps",
+        "text": "Stealthy Steps is the music of Round 6 of Streets of Rage (Sega, 1991), the Factory. Here the players meet two Southers at once as the boss of the round, says Sega Retro."
+      },
+      {
+        "title": "An acid bass from FM",
+        "text": "Yuzo Koshiro wrote that recreating the piercing sound of analog synthesizers like the Roland TB-303 took \"a good deal of painstaking work\". The FM chip of the Genesis has no filter, so he got there with careful programming instead."
+      }
+    ]
+  }
+}

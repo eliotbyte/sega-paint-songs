@@ -1,0 +1,56 @@
+{
+  "game": "Skeleton Krew",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc 1",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Perc 2",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/sk-stage-6-kadavers-base.png",
+        "caption": "Kadaver's base"
+      },
+      {
+        "title": "Stage 6 - Kadaver's Base",
+        "text": "This tune is named for the last level of the Mega Drive game Skeleton Krew (Core Design, 1995), Kadaver's Base. The Amiga version has no such level. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Two forms",
+        "text": "Kadaver fights twice, say VGJUNK and Super Adventures in Gaming: first as a wizard firing glowing balls, then as a cyborg frog with Gatling guns."
+      },
+      {
+        "title": "Saw blades",
+        "text": "VGJUNK called it the most interesting level to look at, with talon walls, saw blades and monsters with fused hands."
+      }
+    ]
+  }
+}

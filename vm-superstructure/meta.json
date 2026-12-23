@@ -1,0 +1,52 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L1": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L2": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L5": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-superstructure.png",
+        "caption": "Superstructure"
+      },
+      {
+        "title": "Day 10: Superstructure / Day 13: Dark Ruins",
+        "text": "Superstructure is Day 10 of Vectorman (BlueSky Software, 1995). The same tune plays on Day 13, Dark Ruins."
+      },
+      {
+        "title": "The rocket nobody played",
+        "text": "BlueSky wanted its artists to draw tiles that could be used again on other levels of Vectorman. The first level built that way was Wicker Rocket, in which Vectorman rides a rocket made of wicker. Sega Retro says that the team cut it because they \"could not make it fun\", as designer Mark Lorenzen put it."
+      }
+    ]
+  }
+}

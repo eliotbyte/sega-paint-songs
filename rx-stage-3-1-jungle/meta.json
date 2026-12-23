@@ -1,0 +1,75 @@
+{
+  "game": "Ranger X",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 6",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 11",
+      "sprite": "coin"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/rx-stage-3-1-jungle.png",
+        "caption": "Stage 3"
+      },
+      {
+        "title": "Stage 3-1 (Jungle)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the jungle of Stage 3, where little sunlight gets through the trees, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Above the trees",
+        "text": "In the jungle Ranger X can fly above the trees to recharge, says Sega Retro, or stand on Eos to rest."
+      },
+      {
+        "title": "No design document",
+        "text": "Ranger X had no design document, the developers said in 1993. Features went in as memory allowed, and they tried not to copy other games."
+      }
+    ]
+  }
+}

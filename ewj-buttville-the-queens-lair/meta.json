@@ -1,0 +1,86 @@
+{
+  "game": "Earthworm Jim",
+  "layers": {
+    "L0": {
+      "name": "Marimba",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Hi-hat 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L2": {
+      "name": "Hi-hat 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Guitar",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Slap bass",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Rim",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Open hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ewj/ewj-buttville-the-queens-lair.png",
+        "caption": "The Queen's lair"
+      },
+      {
+        "title": "Buttville: The Queen's Lair",
+        "text": "The Queen's Lair is the end of Earthworm Jim (Shiny Entertainment, 1994), where Jim fights the final boss, Queen Pulsating, Bloated, Festering, Sweaty, Pus-filled, Malformed, Slug-for-a-Butt. VGMPF credits the music to Keith Arem and Mical Pedriana together."
+      },
+      {
+        "title": "The fight",
+        "text": "To beat the Queen in Earthworm Jim, Jim has to stand on the floating Snott platforms that circle her, and shoot her at the 3, 6, 9 and 12 o'clock positions, or whip her once. Then he meets her sister, Princess Whats-Her-Name, says Sega Retro."
+      }
+    ]
+  }
+}

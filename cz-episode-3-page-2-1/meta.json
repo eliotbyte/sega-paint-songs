@@ -1,0 +1,66 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L4": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L5": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-episode-3-page-2-1.png",
+        "caption": "The shipyard"
+      },
+      {
+        "title": "Episode 3, Page 2-1",
+        "text": "Episode 3, Page 2-1 starts the final page of Comix Zone, in the Grave Shipyard. It's a slow song, about 80 beats a minute, and its drums use just two samples, a kick and a snare. In the shipyard, the aliens admit that they needed a new home, \"but our meteor attack failed!\""
+      },
+      {
+        "title": "A puzzle to solve",
+        "text": "Howard Drossin enjoyed writing music for the Genesis. \"You have one channel of low-fi 8-bit samples that you can use for your kick and snare drum,\" he told Gamasutra, and the rest is built from FM bass, keyboard and horn sounds. \"For me, it was like a puzzle that I had to solve.\""
+      }
+    ]
+  }
+}

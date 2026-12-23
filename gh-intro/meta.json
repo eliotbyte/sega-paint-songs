@@ -1,0 +1,96 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/gh-intro.png",
+        "caption": "The story"
+      },
+      {
+        "title": "Intro",
+        "text": "This is the music of the story demo that opens Gunstar Heroes (Treasure, 1993), before the title screen. Like every tune of the game, it was composed by Norio Hanzawa, credited in the game as N.Hanzawa."
+      },
+      {
+        "title": "Two stories",
+        "text": "The intro of Gunstar Heroes tells a different story in each region, says Sega Retro. In the West, Colonel Red kidnaps Green and wants the Golden Silver. In Japan, General Grey and Dr. Brown face four Gunstars: Red, Blue, Green and Yellow."
+      },
+      {
+        "title": "Not the game's names",
+        "text": "Most titles of the Gunstar Heroes music come from its Game Gear version and its 1993 arranged album. The Mega Drive game itself only numbers its tracks: this one is \"Story Demo\"."
+      }
+    ]
+  }
+}

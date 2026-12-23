@@ -1,0 +1,69 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-flying-battery-zone-act-1.png",
+        "caption": "Flying Battery 1"
+      },
+      {
+        "title": "Flying Battery Zone Act 1",
+        "text": "This is the music of Act 1 of Flying Battery in Sonic 3 & Knuckles (Sega, 1994), Eggman's flying warship. Its composer is not known. Sonic 3 alone never plays it: the zone was moved to Sonic & Knuckles."
+      },
+      {
+        "title": "Moved",
+        "text": "Flying Battery was planned for Sonic 3, between Carnival Night and IceCap, says Sonic Retro. It was moved so each game would have six zones."
+      },
+      {
+        "title": "Distinctive",
+        "text": "\"This zone has particularly distinctive music, doesn't it,\" said Takashi Iizuka. The tune uses no PSG channels, says Sonic Retro."
+      }
+    ]
+  }
+}

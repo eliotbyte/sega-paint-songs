@@ -1,0 +1,66 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth 5",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/tf4-space-walk.png",
+        "caption": "Ruin"
+      },
+      {
+        "title": "Space Walk (Stage 2A)",
+        "text": "Space Walk is the music of the first half of Stage 2 of Thunder Force IV (Technosoft, 1992), Ruin: \"a blue ruin facing the void of space\", says Sega Retro. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "A tunnel",
+        "text": "\"This city is constructed on the inside of a large tunnel and the only way out is at the other end,\" said MegaTech."
+      },
+      {
+        "title": "Beams",
+        "text": "Grey ships trap the player between beams of electricity, says StrategyWiki."
+      }
+    ]
+  }
+}

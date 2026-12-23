@@ -1,0 +1,48 @@
+{
+  "game": "Golden Axe",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Theme of Thief",
+        "text": "The Theme of Thief is a short tune of the Mega Drive Golden Axe (Sega, 1989), about half a minute long. No source names the place where it plays. The game's thieves are the little men who run past with sacks of magic and food."
+      },
+      {
+        "title": "Movie screams",
+        "text": "The arcade Golden Axe took its voices from films, says Sega Retro: death screams from First Blood, a scream from An American Werewolf in London, yells from Conan the Destroyer."
+      }
+    ]
+  }
+}

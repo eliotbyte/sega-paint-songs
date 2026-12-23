@@ -1,0 +1,52 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Bell 1",
+      "role": "lead",
+      "color": "#e6b800"
+    },
+    "L1": {
+      "name": "Bell 2",
+      "role": "lead",
+      "color": "#e6b800"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Pad",
+      "role": "bass",
+      "color": "#ffb020"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-rock-n-roller.png",
+        "caption": "Day 7"
+      },
+      {
+        "title": "Day 7: Rock 'n' Roller / Day 14: Underground Vault",
+        "text": "Rock 'N' Roller is Day 7 of Vectorman (BlueSky Software, 1995), an overhead boss stage. The same tune plays on Day 14, Underground Vault."
+      },
+      {
+        "title": "Three bosses",
+        "text": "Day 14 of Vectorman, Underground Vault, has three bosses in a row, according to Sega Retro: Spider Bomber, Piranha and Monkey."
+      }
+    ]
+  }
+}

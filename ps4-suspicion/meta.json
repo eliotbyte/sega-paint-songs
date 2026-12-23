@@ -1,0 +1,69 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc 1 A#4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick 1 A#4",
+      "sprite": "drum"
+    },
+    {
+      "name": "Cymbal 1 A#4",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Tom 2 A#4",
+      "sprite": "tom"
+    },
+    {
+      "name": "Cymbal 1 E5",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Suspicion",
+        "text": "Suspicion plays in Phantasy Star IV (Sega, 1993) when the story turns mysterious or tense, says the Phantasy Star Wiki, a fan wiki. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Birth Valley",
+        "text": "Early in Phantasy Star IV, Professor Holt and his team vanish in Birth Valley. Alys makes the academy's principal talk, and he reveals the sorcerer Zio is behind it, says the Phantasy Star Wiki."
+      }
+    ]
+  }
+}

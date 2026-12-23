@@ -1,0 +1,52 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Slap bass",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L1": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L2": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L3": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L5": {
+      "name": "Guitar 5",
+      "role": "lead",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/vm-tidal-surge.png",
+        "caption": "Tidal Surge"
+      },
+      {
+        "title": "Day 3: Tidal Surge / Day 12: Nightscape / Bonus Round",
+        "text": "Tidal Surge is Day 3 of Vectorman (BlueSky Software, 1995). The same tune plays on Day 12, Nightscape, and in the bonus round."
+      },
+      {
+        "title": "The bonus round",
+        "text": "In the bonus round of Vectorman, the player is a green sphere in the center of the screen, and enemies come in from the sides. There is a one-minute timer. Surviving gives a Success Bonus of 25,000 points, and losing still gives a Loser Bonus of 5,000, says Sega Retro. To get in, the player has to find and destroy a satellite dish."
+      }
+    ]
+  }
+}

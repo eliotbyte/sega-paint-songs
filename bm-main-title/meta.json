@@ -1,0 +1,56 @@
+{
+  "game": "The Adventures of Batman & Robin",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Main Title",
+        "text": "This is the title music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), made by Clockwork Tortoise after the cartoon Batman: The Animated Series. At over nine minutes, it is the longest tune of the game. Jesper Kyd composed it."
+      },
+      {
+        "title": "Raves",
+        "text": "\"I was going to a lot of raves at the time and so this was a perfect time for me to write that kind of score,\" Jesper Kyd told Den of Geek."
+      },
+      {
+        "title": "Upbeat",
+        "text": "\"The developers really wanted me to go into a more upbeat direction than Subterrania and Red Zone,\" said Jesper Kyd, who came from the Danish group Zyrinx."
+      }
+    ]
+  }
+}

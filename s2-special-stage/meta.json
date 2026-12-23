@@ -1,0 +1,80 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bass 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-special-stage.png",
+        "caption": "Special Stage"
+      },
+      {
+        "title": "Special Stage",
+        "text": "The special stage of Sonic the Hedgehog 2 (Sega, 1992) is a half-pipe in three dimensions, where Sonic collects rings for a Chaos Emerald. Sonic can get in by passing a checkpoint with at least 50 rings."
+      },
+      {
+        "title": "Seven stages in a row",
+        "text": "According to Wikipedia, each of the seven special stages in Sonic the Hedgehog 2 asks for a set number of rings, bombs cost ten rings, and the stages get harder and have to be passed in order."
+      },
+      {
+        "title": "Who built the half-pipe",
+        "text": "Sega Retro's credits list Yutaka Sugano for the placement of objects in the special stages of Sonic the Hedgehog 2, and Tim Skelly and Peter Morawiec for their art and computer graphics."
+      }
+    ]
+  }
+}

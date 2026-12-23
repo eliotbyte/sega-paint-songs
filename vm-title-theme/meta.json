@@ -1,0 +1,66 @@
+{
+  "game": "Vectorman",
+  "layers": {
+    "L0": {
+      "name": "Slap bass 1",
+      "role": "bass",
+      "color": "#4cc24c"
+    },
+    "L1": {
+      "name": "Slap bass 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Brass",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Title Theme",
+        "text": "The title screen of Vectorman, the 1995 Genesis game by BlueSky Software and Sega, plays a short tune of about 26 seconds. The game's credits list one person under \"Sound And Music\", Jon Holland."
+      },
+      {
+        "title": "The DJ who kept calling",
+        "text": "According to Sega Retro, Jon Holland was an electronic musician and DJ who had been cold-calling BlueSky Software for some time and had left a demo tape with the company's usual composer, Sam Powell. When Powell was busy with other projects, BlueSky hired Holland for Vectorman. The credits of the game thank Sam Powell."
+      },
+      {
+        "title": "Techno, good or bad",
+        "text": "GamePro wrote in its review in November 1995 that in Vectorman \"the music is techno at its worst, but it's still pretty good\"."
+      }
+    ]
+  }
+}

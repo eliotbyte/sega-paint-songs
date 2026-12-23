@@ -1,0 +1,43 @@
+{
+  "game": "Skeleton Krew",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Unknown (Sound Test 05)",
+        "text": "This tune is number 5 in the sound test of the Mega Drive game Skeleton Krew (Core Design, 1995). Nobody has named it, and no source says where it plays."
+      },
+      {
+        "title": "Not impressed",
+        "text": "Sega-16 found the music \"both boring and unimpressive\". A longplay writer disagreed: \"The most notable aspect of the game is its music\"."
+      }
+    ]
+  }
+}

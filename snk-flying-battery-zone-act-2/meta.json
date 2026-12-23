@@ -1,0 +1,69 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/s3-flying-battery-zone-act-2.png",
+        "caption": "Flying Battery 2"
+      },
+      {
+        "title": "Flying Battery Zone Act 2",
+        "text": "This is the music of Act 2 of Flying Battery in Sonic 3 & Knuckles (Sega, 1994). Its composer is not known."
+      },
+      {
+        "title": "A snowboard",
+        "text": "At the end of the zone Sonic breaks a door off the ship. The same door was meant to be the snowboard at the start of IceCap, says Sonic Retro."
+      },
+      {
+        "title": "In the credits",
+        "text": "This tune is one of the zone themes in the medley of the Sonic & Knuckles credits."
+      }
+    ]
+  }
+}

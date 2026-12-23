@@ -1,0 +1,75 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Horn",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Timpani hi",
+      "sprite": "ring"
+    },
+    {
+      "name": "Timpani low",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/s1-boss-theme.png",
+        "caption": "Boss"
+      },
+      {
+        "title": "Boss Theme",
+        "text": "The boss theme of Sonic the Hedgehog (Sega, 1991) plays whenever Sonic fights Dr. Eggman, who waits at the end of every zone. VGMPF lists it at 52 seconds."
+      },
+      {
+        "title": "Music for a climax",
+        "text": "In an interview with Sega, Masato Nakamura, the composer of Sonic the Hedgehog, said that he wanted to write \"climactic music for when bosses would show up\". Sega Retro credits the design of the boss fights to Naoto Ohshima, the creator of Sonic."
+      }
+    ]
+  }
+}

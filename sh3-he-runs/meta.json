@@ -1,0 +1,92 @@
+{
+  "game": "Shinobi III",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/sh3-he-runs.png",
+        "caption": "Round 1-2"
+      },
+      {
+        "title": "He Runs",
+        "text": "He Runs is the music of Round 1-2 of Shinobi III: Return of the Ninja Master (Sega, 1993). The first round is called Zeed's Resurrection, and its second half moves from the forest into caves guarded by large samurai who block shots and send a wave along the ground."
+      },
+      {
+        "title": "New moves",
+        "text": "The first round of Shinobi III teaches Joe Musashi's new moves, the fan shrine RQ87 points out. He can hang from lines overhead, jump off walls, slash on the run and somersault."
+      },
+      {
+        "title": "A secret melody",
+        "text": "Sega Retro describes a cheat in Shinobi III. On the options screen, play He Runs, Japonesque, Shinobi Walk, Sakura and Getufu in that order. If Getufu does not play, the code worked, and Joe takes no damage in the next game, though he can still die by falling."
+      }
+    ]
+  }
+}

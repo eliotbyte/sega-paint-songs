@@ -1,0 +1,66 @@
+{
+  "game": "Ecco: The Tides of Time",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc 2",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/e2-two-tides.png",
+        "caption": "Two Tides"
+      },
+      {
+        "title": "Two Tides",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Two Tides, the fourth level of the game. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Second best",
+        "text": "The blog Gamer Reverie named Two Tides its second favorite track of the series."
+      },
+      {
+        "title": "Remixed",
+        "text": "On OC ReMix, \"Another Seascape\" by halc (2010) joins Two Tides with \"Heart of the Giant\" from the Sega CD version, and MkVaff made \"Two Tides (Sin City Mix)\" in 2024."
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Brass",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/s1-special-stage.png",
+        "caption": "Special Stage"
+      },
+      {
+        "title": "Special Stage",
+        "text": "The special stage of Sonic the Hedgehog (Sega, 1991) is a spinning maze in which Sonic hunts for a Chaos Emerald. To get in, Sonic finishes the first or second act of a zone with at least 50 rings and jumps through the giant ring at the end. Sega Retro credits the stage's game system to Naoto Ohshima, who also created Sonic. VGMPF lists the tune at 1 minute 16 seconds."
+      }
+    ]
+  }
+}

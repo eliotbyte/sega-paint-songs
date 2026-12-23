@@ -1,0 +1,53 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Whistle 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Whistle 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "title": "Game Over",
+        "text": "The Game Over tune of Sonic the Hedgehog 2 (Sega, 1992) plays for about eleven seconds after Sonic loses his last life. Sega Retro credits it to Masato Nakamura."
+      },
+      {
+        "title": "From the first game",
+        "text": "The notes of this tune fall on exactly the same steps as in the Game Over tune of the first Sonic the Hedgehog."
+      }
+    ]
+  }
+}

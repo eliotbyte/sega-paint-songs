@@ -1,0 +1,74 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM Drums",
+      "role": "perc",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [
+    {
+      "name": "Guitar chug",
+      "sprite": "skull"
+    },
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "edited": true,
+    "pages": [
+      {
+        "picture": "../_games/skitchin/cover-2.png",
+        "caption": ""
+      },
+      {
+        "title": "Benign Fluff",
+        "text": "Benign Fluff isn't tied to any race. It's one of the 16 songs in Skitchin's CD Player, all of them written by Jeff van Dyck. Between races, the menu gives you three choices: Next Race, Shop and CD Player."
+      },
+      {
+        "title": "16 tunes to choose from",
+        "text": "According to Mean Machines Sega, EA made \"quite a big deal\" of the 16 tunes you can choose from in Skitchin'. The magazine wasn't impressed, though, and pointed out that \"the concept isn't exactly new.\""
+      },
+      {
+        "title": "The graffiti artists",
+        "text": "To get the graffiti for Skitchin', the team photographed walls around Toronto and called a phone number they found on one of them. The painters, Carlos Zelaya, Zack Benwell and Nelson Garcia, were too young to drive, so they met the team at a train station."
+      }
+    ]
+  }
+}

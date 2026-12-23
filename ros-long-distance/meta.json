@@ -1,0 +1,79 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/ros-long-distance.png",
+        "caption": "Story"
+      },
+      {
+        "title": "Long Distance",
+        "text": "Long Distance is the music of the story demo of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. Three years after Shinobi, the Zeed crime syndicate is back as Neo Zeed: it kills Joe Musashi's master and kidnaps his fiancee Naoko. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Missing from the album",
+        "text": "Long Distance is not on The Super Shinobi & Works, the 1989 album of the game's music. Data Discs put it second on its 2021 remaster."
+      },
+      {
+        "title": "Dance and Japan",
+        "text": "\"As far as the music for the game I wanted to meld dance music and traditional Japanese instruments,\" Yuzo Koshiro said in a 1999 interview with RocketBaby."
+      }
+    ]
+  }
+}

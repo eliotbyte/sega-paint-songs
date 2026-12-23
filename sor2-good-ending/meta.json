@@ -1,0 +1,76 @@
+{
+  "game": "Streets of Rage 2",
+  "layers": {
+    "L0": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/sor2-good-ending.png",
+        "caption": "Good ending"
+      },
+      {
+        "title": "Good Ending",
+        "text": "The ending music of Streets of Rage 2 (Sega, 1992) is listed as \"Good End\" both in the game's table of music and on the 1993 soundtrack album, where it runs 1 minute 51 seconds."
+      },
+      {
+        "title": "The best music on the Megadrive",
+        "text": "When MegaTech magazine reviewed Streets of Rage 2 in January 1993, it gave the sound 98% and said it was \"the best music you've ever heard on the Megadrive\". GameFan gave the game its award for Best Game Music."
+      }
+    ]
+  }
+}

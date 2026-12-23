@@ -1,0 +1,76 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Grind",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-boss-theme-woe-is-the-world.png",
+        "caption": "Boss"
+      },
+      {
+        "title": "Boss Theme",
+        "text": "Boss Theme (Woe is the World) is the music for the boss fights in Comix Zone, at about 140 beats a minute. According to Hardcore Gaming 101, each boss has a trick, and you can use the scenery around it to beat it faster."
+      },
+      {
+        "title": "Woe Is the World on CD",
+        "text": "Roadkill's version, \"Woe Is the World,\" has a guitar solo by Philip Stevenson, who co-produced their CD and also plays the solo on \"Feed My Disease.\" The CD went on sale on its own in 1996 in Sega's Sega Tunes series, and in 2010 it was included in the Japanese set Mega Drive Last Action Heroes."
+      }
+    ]
+  }
+}

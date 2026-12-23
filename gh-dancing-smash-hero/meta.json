@@ -1,0 +1,100 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/gh-dancing-smash-hero.png",
+        "caption": "The helicopter"
+      },
+      {
+        "title": "Dancing-Smash-Hero",
+        "text": "This is the boss music of Stage 3 of Gunstar Heroes (Treasure, 1993), known as Dancing-Smash-Hero. The Gunstars fight Smash Daisaku on the blades of a helicopter, then Captain Orange himself. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Throw him",
+        "text": "Captain Orange fights only hand to hand. Thrown onto the helicopter blades, says Sega Retro, he takes the most damage, up to about 400 points."
+      },
+      {
+        "title": "Kazuo or Norio?",
+        "text": "VGMPF once credited the music of Stages 2 and 3 to a \"Kazuo Hanzawa\". Its own page on the composer says he has been credited as Norio, Kazuo and Ichio, and that Norio is believed to be his real name."
+      }
+    ]
+  }
+}

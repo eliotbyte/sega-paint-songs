@@ -1,0 +1,74 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM Drums",
+      "role": "perc",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [
+    {
+      "name": "Guitar chug",
+      "sprite": "skull"
+    },
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "edited": true,
+    "pages": [
+      {
+        "picture": "../_games/skitchin/cover-4.png",
+        "caption": ""
+      },
+      {
+        "title": "Busted!",
+        "text": "Hanging on to a police car pays more than any other ride in Skitchin', but if the officers spot you, you get a fine and you're out of the race. That's when Busted! plays."
+      },
+      {
+        "title": "What the police say",
+        "text": "Skitchin's police officers have their own jokes. One officer says, \"You're skitchin', and I'm scratchin',\" meaning he's writing you a ticket. Another thanks you for helping him make his quota for the day."
+      },
+      {
+        "title": "The \"Bitchin'\" ad",
+        "text": "EA's ads asked \"Remember Road Rash?!\" and called Skitchin' \"Skatin', Hitchin', Bitchin'.\" Kids wrote angry letters about it. EA's publicist answered that \"bitchin'\" just means excellent, and it rhymes."
+      }
+    ]
+  }
+}

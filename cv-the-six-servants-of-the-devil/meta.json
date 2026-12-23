@@ -1,0 +1,51 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/cv-the-six-servants-of-the-devil.png",
+        "caption": "Stage 1 boss"
+      },
+      {
+        "title": "The Six Servants of the Devil (Stage Boss Theme)",
+        "text": "The Six Servants of the Devil is the music of the big stage bosses of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
+      },
+      {
+        "title": "The bosses",
+        "text": "The stage bosses of Bloodlines include the Armor Battler, the Golem, the Gargoyle and the Gear Steamer, says the Castlevania Wiki."
+      },
+      {
+        "title": "Throne room",
+        "text": "The boss of Stage 1 is fought in Dracula's old throne room, says the Castlevania Wiki."
+      }
+    ]
+  }
+}

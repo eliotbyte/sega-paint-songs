@@ -1,0 +1,43 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Bloody Tears (Classic Tune 2)",
+        "text": "Bloody Tears is the day music of Castlevania II: Simon's Quest, by Kenichi Matsubara, hidden in Castlevania: Bloodlines (Konami, 1994). The game hides it behind a code, says Sega Retro: play BGM 05 and sound 073 in the options, and from then on a fully powered-up weapon brings one of three classic Castlevania tunes in place of the stage music."
+      },
+      {
+        "title": "A favorite",
+        "text": "Bloody Tears is one of the most popular Castlevania tunes, says the Castlevania Wiki, arranged again and again."
+      }
+    ]
+  }
+}

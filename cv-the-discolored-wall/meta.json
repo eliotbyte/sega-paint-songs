@@ -1,0 +1,51 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/cv-the-discolored-wall.png",
+        "caption": "Tower of Pisa"
+      },
+      {
+        "title": "The Discolored Wall (Stage 3)",
+        "text": "The Discolored Wall is the music of Stage 3 of Castlevania: Bloodlines (Konami, 1994), the Leaning Tower of Pisa, says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
+      },
+      {
+        "title": "A leaning tower",
+        "text": "The halls of Stage 3 slant and the tower wobbles, says castlevaniadungeon.net, and Medusa heads try to knock the hero off on the climb outside."
+      },
+      {
+        "title": "The Phantom?",
+        "text": "Fans note that a repeating melody of this tune resembles one from The Phantom of the Opera, says the Castlevania Wiki. No one knows if it was an influence."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "game": "Comix Zone",
+  "layers": {
+    "L0": {
+      "name": "Guitar 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Guitar 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Guitar 3",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L4": {
+      "name": "Guitar 4",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "bomb"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cz/cz-results.png",
+        "caption": "Results"
+      },
+      {
+        "title": "Results",
+        "text": "Results plays at the end of a level in Comix Zone. That's where Sketch Turner gets a super hero rating for how well he's doing, as MobyGames puts it. The song runs about 45 seconds, at about 128 beats a minute."
+      },
+      {
+        "title": "84 percent on average",
+        "text": "Comix Zone averages 84% over the 45 reviews collected by Sega Retro. Fusion and the Czech magazine LeveL gave it full marks, and GamePro gave it 75%. GamePro liked the comic book look but warned, \"after a few panels, the honeymoon's over.\""
+      }
+    ]
+  }
+}

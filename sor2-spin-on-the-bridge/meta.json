@@ -1,0 +1,84 @@
+{
+  "game": "Streets of Rage 2",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/sor2-spin-on-the-bridge.png",
+        "caption": "Round 2"
+      },
+      {
+        "title": "Spin on the Bridge",
+        "text": "Spin on the Bridge is the music of Round 2-1 in Streets of Rage 2 (Sega, 1992), the start of the second stage. Designer Ayano Koshiro told shmuplations in 2015 that the second stage was the one \"with the motorcycles\", the bikers who ride across the bridge."
+      },
+      {
+        "title": "Hip hop on crack",
+        "text": "A review on Square Enix Music Online, as Wikipedia quotes it, described Spin on the Bridge as \"hip hop on crack\" with \"absolutely wicked breakbeats\". On the 1993 album it runs 4 minutes 35 seconds, the second longest track after the Super Mix."
+      },
+      {
+        "title": "A Street Fighter II in the office",
+        "text": "Ayano Koshiro designed the fighters of Streets of Rage 2, and she and her brother, composer Yuzo Koshiro, were fans of Street Fighter II. They liked it so much, she said, that they bought an arcade cabinet and had it installed in the office of their company, Ancient."
+      }
+    ]
+  }
+}

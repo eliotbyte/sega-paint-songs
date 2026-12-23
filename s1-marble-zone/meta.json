@@ -1,0 +1,76 @@
+{
+  "game": "Sonic the Hedgehog",
+  "layers": {
+    "L0": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Slap bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Horn 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Horn 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s1/marble.png",
+        "caption": "Marble"
+      },
+      {
+        "title": "Marble Zone",
+        "text": "Marble Zone is the second level of Sonic the Hedgehog (Sega, 1991). The music is by Masato Nakamura of Dreams Come True. Its drums come from the Genesis's noise generator, which is tuned to follow the third tone channel so that the noise gets a pitch. Only this tune and the staff roll use that trick."
+      },
+      {
+        "title": "The unused 8-bit version",
+        "text": "Yuzo Koshiro, a Japanese composer, adapted Masato Nakamura's music for the 8-bit Master System and Game Gear versions of Sonic the Hedgehog. According to Wikipedia, only three of his converted tracks were used. One that wasn't was his 8-bit arrangement of the Marble Zone theme."
+      }
+    ]
+  }
+}

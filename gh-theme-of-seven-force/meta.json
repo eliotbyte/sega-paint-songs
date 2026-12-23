@@ -1,0 +1,108 @@
+{
+  "game": "Gunstar Heroes",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 4",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 hi",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 mid",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3 low",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/gh-theme-of-seven-force.png",
+        "caption": "Seven Force"
+      },
+      {
+        "title": "Theme of Seven-Force",
+        "text": "This is the boss music of Stage 2 of Gunstar Heroes (Treasure, 1993), the fight with Seven Force. The boss has seven forms, and Hard mode makes the player beat them all. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Circles and squares",
+        "text": "Treasure built Seven Force out of circles and squares, says Wikipedia, so the huge robot would fit in the Mega Drive's video memory."
+      },
+      {
+        "title": "Back in Alien Soldier",
+        "text": "Sega Retro notes that the theme was remixed as \"7th Force\" in Alien Soldier, Treasure's 1995 Mega Drive game."
+      },
+      {
+        "title": "The most energetic",
+        "text": "Contributors to the OC ReMix tribute album called the Seven Force theme the most energetic track of the Gunstar Heroes soundtrack."
+      }
+    ]
+  }
+}

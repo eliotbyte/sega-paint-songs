@@ -1,0 +1,56 @@
+{
+  "game": "Castlevania: Bloodlines",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Beating in Darkness (Title Theme)",
+        "text": "The Beating in Darkness is the title screen music of Castlevania: Bloodlines (Konami, 1994), by Michiru Yamane. The title reads Vampire Killer in Japan and Castlevania: The New Generation in Europe."
+      },
+      {
+        "title": "Expert",
+        "text": "The Konami code on the title screen opens Expert mode, says Sega Retro. Finish the game on Normal and the credits end with \"Try Expert Mode!\""
+      },
+      {
+        "title": "Her first",
+        "text": "Bloodlines was Michiru Yamane's first Castlevania, says Wikipedia. She later wrote the music of Symphony of the Night and many more."
+      }
+    ]
+  }
+}

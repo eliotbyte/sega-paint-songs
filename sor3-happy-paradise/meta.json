@@ -1,0 +1,71 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-happy-paradise.png",
+        "caption": "Stage 4"
+      },
+      {
+        "title": "Happy Paradise",
+        "text": "Happy Paradise is the music of Stage 4 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. Yuzo Koshiro composed it. Sega Retro calls the stage the Underground Entrance, a secret supply route of the Syndicate where small automatic wagons pass through."
+      },
+      {
+        "title": "A PC-98 instead of a PC-88",
+        "text": "Yuzo Koshiro wrote the music of the first two Streets of Rage games on an NEC PC-88 computer. For Streets of Rage 3 he moved to a PC-98, where he upgraded his music editor and built the automatic composition tool into it."
+      }
+    ]
+  }
+}

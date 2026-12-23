@@ -1,0 +1,61 @@
+{
+  "game": "Alien Soldier",
+  "layers": {
+    "L0": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bell 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bell 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Title Theme",
+        "text": "This is the title music of the Mega Drive game Alien Soldier (Treasure, 1995). The 2020 vinyl calls it \"Alien Soldier\". Norio Hanzawa composed it."
+      },
+      {
+        "title": "For Megadrivers",
+        "text": "The start screen says \"For Megadrivers Custom\". \"We were trying to be as explicit as possible that this was a game for the hardcore Megadrive player,\" said Masato Maegawa."
+      },
+      {
+        "title": "Super Hard",
+        "text": "The only difficulty levels are Super Easy and Super Hard. \"If you're a real Megadriver, you'll pick Super Hard!\" said Maegawa."
+      }
+    ]
+  }
+}

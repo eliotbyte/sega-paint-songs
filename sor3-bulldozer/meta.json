@@ -1,0 +1,76 @@
+{
+  "game": "Streets of Rage 3",
+  "layers": {
+    "L0": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Lead 2",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/sor3-bulldozer.png",
+        "caption": "The bulldozer"
+      },
+      {
+        "title": "Bulldozer",
+        "text": "Bulldozer is the music of the second part of Stage 3 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. There the villain Donovan drives a bulldozer at the players, who can punch it back, says Sega Retro. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "Rotterdam in Tokyo",
+        "text": "Yuzo Koshiro wrote that Rotterdam techno, also called gabber, with its distorted kick drum and high tempo, was popular in the clubs at the time. Its influence on Streets of Rage 3, he said, \"can be heard most clearly in Mr. Kawashima's track Bulldozer\"."
+      }
+    ]
+  }
+}

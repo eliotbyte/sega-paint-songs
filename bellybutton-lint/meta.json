@@ -1,0 +1,66 @@
+{
+  "game": "Skitchin'",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Guitars",
+      "role": "sample",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM Drums",
+      "role": "perc",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": [
+    {
+      "name": "Chord",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Pad 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Pad 2",
+      "sprite": "guitar"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum",
+      "drumRow": 31
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare",
+      "drumRow": 35
+    }
+  ],
+  "info": {
+    "edited": true,
+    "pages": [
+      {
+        "picture": "../_games/skitchin/cover-3.png",
+        "caption": ""
+      },
+      {
+        "title": "Bellybutton Lint",
+        "text": "Bellybutton Lint is the only song in Skitchin's CD Player without the palm-muted guitar chug. Its guitars play chords and pads instead. The fan site Genesis Temple, in its look back at the game, names it the writer's favorite."
+      },
+      {
+        "title": "Critics who didn't like the music",
+        "text": "Not every critic liked the music in Skitchin'. Mean Machines Sega heard a \"lukewarm thrashy style.\" VideoGames gave the sound 5 out of 10 and said skaters would rather listen to Schoolly D or Rocket from the Crypt."
+      }
+    ]
+  }
+}

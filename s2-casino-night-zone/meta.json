@@ -1,0 +1,80 @@
+{
+  "game": "Sonic the Hedgehog 2",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s2/s2-casino-night-zone.png",
+        "caption": "Casino Night"
+      },
+      {
+        "title": "Casino Night Zone",
+        "text": "Casino Night Zone is the fourth level of Sonic the Hedgehog 2 (Sega, 1992). Its tune is one of the longer ones in the game, over two minutes in VGMPF's list."
+      },
+      {
+        "title": "Brass and slap bass",
+        "text": "The Sonic Stadium reviewer BlitzChris praised \"the simulated brass and slap-bass in Casino Night\" in a 2010 review of the soundtrack, and said that the Casino Night tune for two players was his favorite of all."
+      },
+      {
+        "title": "A zone inspired by pinball",
+        "text": "Wikipedia says that Casino Night Zone was inspired by pinball, and that its artwork was reworked shortly before the game came out."
+      }
+    ]
+  }
+}
